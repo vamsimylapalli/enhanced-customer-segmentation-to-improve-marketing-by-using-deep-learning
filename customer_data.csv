@@ -1,0 +1,1001 @@
+CustomerID,Age,Gender,Income,LastPurchase,PurchaseFrequency,ProductCategory,AmountSpent,ReviewText
+1001,47,Female,39688,08-04-2025,5,Books,11426,The storyline is gripping and kept me hooked till the last page.
+1002,50,Male,21833,03-04-2025,1,Electronics,17493,Started lagging and heating up just after a few weeks of use.
+1003,20,Female,35009,31-05-2025,2,Fashion,11175,The fashion item fits perfectly and the quality is excellent.
+1004,20,Female,90804,15-05-2025,5,Fashion,11795,The fabric quality is excellent and feels very comfortable to wear.
+1005,32,Female,29152,10-04-2025,1,Fashion,13549,The fashion item fits perfectly and the quality is excellent.
+1006,41,Male,96228,01-06-2025,9,Books,4713,Beautifully written with deep life lessons and relatable characters.
+1007,24,Male,38388,07-05-2025,7,Fashion,18096,Looks stylish but the fitting could have been better.
+1008,38,Male,27861,26-04-2025,4,Sports,15499,Looks good but lacks proper cushioning and support for sports.
+1009,36,Female,42538,26-04-2025,3,Appliances,16244,"looks stylish but functionality is poor,service support is terrible"
+1010,46,Male,25189,04-05-2025,4,Electronics,9487,Looks good but the product stopped working unexpectedly within months
+1011,20,Female,70635,13-04-2025,5,Sports,11464,Sturdy build and gives excellent grip during intense workouts.
+1012,20,Female,83334,05-05-2025,8,Books,14795,The storyline is gripping and kept me hooked till the last page.
+1013,21,Male,42656,16-05-2025,10,Electronics,6572,"Average build quality, works fine but feels a bit outdated."
+1014,49,Male,25396,11-04-2025,4,Sports,2100,Looks good but lacks proper cushioning and support for sports.
+1015,21,Male,95977,07-05-2025,9,Fashion,18389,Looks stylish but the fitting could have been better.
+1016,38,Female,95836,04-04-2025,3,Appliances,15775,"looks stylish but functionality is poor,service support is terrible"
+1017,43,Female,61922,21-05-2025,4,Appliances,4930,"energy efficient and user-friendly, totally worth the prize"
+1018,22,Female,26397,13-04-2025,7,Electronics,9650,Excellent performance with fast processing and smooth user experience.
+1019,22,Male,81077,23-05-2025,9,Books,1400,Beautifully written with deep life lessons and relatable characters.
+1020,29,Male,25395,21-04-2025,7,Sports,9960,The product is okay but didn’t meet my high expectations.
+1021,42,Female,97920,09-04-2025,7,Fashion,6903,The fabric quality is excellent and feels very comfortable to wear.
+1022,25,Male,40522,16-05-2025,7,Books,17915,Beautifully written with deep life lessons and relatable characters.
+1023,33,Female,59298,17-04-2025,2,Appliances,18194,"looks stylish but functionality is poor,service support is terrible"
+1024,25,Male,85717,21-04-2025,1,Sports,1095,Looks good but lacks proper cushioning and support for sports.
+1025,50,Male,33013,21-04-2025,10,Fashion,17864,Looks stylish but the fitting could have been better.
+1026,23,Female,87315,10-05-2025,10,Sports,5042,Material quality is poor and got damaged within a few uses.
+1027,33,Female,40818,01-05-2025,7,Books,15782,The storyline is gripping and kept me hooked till the last page.
+1028,52,Male,55211,10-04-2025,10,Books,18637,Beautifully written with deep life lessons and relatable characters.
+1029,60,Male,24393,03-05-2025,10,Sports,19444,"Lightweight, comfortable, and perfect for daily sports activities."
+1030,60,Male,35453,14-05-2025,8,Beauty,13108,Very greasy and the fragrance is too strong to handle.
+1031,32,Male,62543,09-04-2025,4,Fashion,1701,Received a totally different product from what was shown online.
+1032,18,Female,21013,06-05-2025,3,Fashion,9707,The fashion item fits perfectly and the quality is excellent.
+1033,46,Male,22243,30-04-2025,4,Sports,19190,Looks good but lacks proper cushioning and support for sports.
+1034,18,Male,90454,25-04-2025,10,Electronics,18162,"Average build quality, works fine but feels a bit outdated."
+1035,32,Female,88215,26-05-2025,4,Appliances,14288,"energy efficient and user-friendly, totally worth the prize"
+1036,30,Male,72103,29-05-2025,7,Electronics,8620,Crystal clear display and sound quality makes it totally worth buying.
+1037,34,Female,28013,08-04-2025,9,Books,13944,Poorly written with a confusing plot and no clear direction.
+1038,35,Female,67265,07-05-2025,4,Electronics,3858,Excellent performance with fast processing and smooth user experience.
+1039,42,Male,82185,31-05-2025,10,Electronics,18659,"Average build quality, works fine but feels a bit outdated."
+1040,20,Female,59162,24-04-2025,6,Electronics,8062,Excellent performance with fast processing and smooth user experience.
+1041,44,Male,75013,17-05-2025,6,Books,16736,Overrated book with repetitive content and no fresh ideas.
+1042,51,Female,74227,20-05-2025,9,Appliances,14017,"build quality is excellent,works smoothly"
+1043,47,Male,24413,14-05-2025,7,Electronics,7185,Crystal clear display and sound quality makes it totally worth buying.
+1044,24,Male,31995,22-04-2025,3,Appliances,2254,takes too long to complete the tasks and overheats
+1045,46,Male,65110,29-05-2025,5,Beauty,11349,"The product is overhyped, didn’t show any visible difference."
+1046,21,Male,76180,21-05-2025,7,Beauty,14517,Very greasy and the fragrance is too strong to handle.
+1047,40,Male,56686,25-04-2025,2,Fashion,11498,Received a totally different product from what was shown online.
+1048,27,Female,62212,04-05-2025,2,Beauty,8777,Gives an instant glow and feels super light on skin
+1049,43,Male,60292,28-04-2025,7,Fashion,3629,Looks stylish but the fitting could have been better.
+1050,47,Male,57119,14-05-2025,4,Fashion,16441,Received a totally different product from what was shown online.
+1051,56,Female,29243,31-05-2025,7,Sports,11871,Material quality is poor and got damaged within a few uses.
+1052,18,Female,76969,30-04-2025,3,Electronics,10324,The electronic product works flawlessly and is worth the price.
+1053,40,Male,58858,01-05-2025,5,Sports,11664,The product is okay but didn’t meet my high expectations.
+1054,19,Male,41011,06-04-2025,10,Fashion,7608,Looks stylish but the fitting could have been better.
+1055,57,Male,28464,14-04-2025,2,Books,11216,Poorly written with a confusing plot and no clear direction.
+1056,39,Male,94234,17-04-2025,6,Books,12182,Overrated book with repetitive content and no fresh ideas.
+1057,21,Female,26965,30-05-2025,7,Appliances,5553,"build quality is excellent,works smoothly"
+1058,47,Male,72834,13-05-2025,6,Books,15222,Beautifully written with deep life lessons and relatable characters.
+1059,26,Female,99977,17-05-2025,1,Appliances,9292,"stopped working properly within two months, very disappointed with durability"
+1060,29,Female,34219,11-04-2025,9,Beauty,13164,"Long-lasting effect with no side effects, totally satisfied."
+1061,24,Male,50080,19-05-2025,4,Books,10561,Overrated book with repetitive content and no fresh ideas.
+1062,24,Female,20069,16-05-2025,8,Beauty,16255,"Average results,works okay but nothing extraodinary"
+1063,18,Male,57572,08-04-2025,4,Appliances,13395,takes too long to complete the tasks and overheats
+1064,57,Female,85174,12-05-2025,4,Fashion,1750,The fabric quality is excellent and feels very comfortable to wear.
+1065,46,Female,39528,24-05-2025,10,Fashion,9252,The material feels cheap and started fading after one wash.
+1066,21,Female,41285,27-04-2025,4,Sports,961,Sturdy build and gives excellent grip during intense workouts.
+1067,59,Female,33209,21-04-2025,3,Beauty,2238,Gives an instant glow and feels super light on skin
+1068,40,Male,87676,30-05-2025,4,Books,8955,Overrated book with repetitive content and no fresh ideas.
+1069,26,Male,74243,08-05-2025,9,Sports,5170,The product is okay but didn’t meet my high expectations.
+1070,52,Male,86306,30-05-2025,5,Electronics,5602,Looks good but the product stopped working unexpectedly within months
+1071,40,Male,74755,18-04-2025,5,Books,7173,Overrated book with repetitive content and no fresh ideas.
+1072,44,Male,48910,08-04-2025,9,Beauty,15306,Very greasy and the fragrance is too strong to handle.
+1073,19,Male,26284,22-05-2025,1,Sports,8155,Looks good but lacks proper cushioning and support for sports.
+1074,47,Male,84063,04-05-2025,8,Appliances,2430,value for money with all the essential features
+1075,48,Female,60126,16-04-2025,4,Fashion,11224,The fabric quality is excellent and feels very comfortable to wear.
+1076,23,Female,52898,14-04-2025,2,Beauty,19136,Gives an instant glow and feels super light on skin
+1077,24,Female,93241,27-05-2025,6,Books,12746,The storyline is gripping and kept me hooked till the last page.
+1078,47,Male,25833,21-04-2025,1,Fashion,9298,The material feels cheap and started fading after one wash.
+1079,59,Male,62240,27-04-2025,3,Beauty,16047,Caused breakouts and skin irritation within a few days of use.
+1080,36,Male,74420,15-04-2025,9,Appliances,568,compact design with powerful performance
+1081,50,Female,36782,02-05-2025,7,Beauty,10330,"Average results,works okay but nothing extraodinary"
+1082,46,Female,34800,21-04-2025,1,Sports,11622,The sports equipment is durable and performs well.
+1083,48,Male,21732,04-05-2025,9,Books,15362,Beautifully written with deep life lessons and relatable characters.
+1084,31,Female,60690,26-05-2025,6,Electronics,2630,Excellent performance with fast processing and smooth user experience.
+1085,26,Male,67635,17-04-2025,3,Books,11302,Overrated book with repetitive content and no fresh ideas.
+1086,25,Female,62009,23-04-2025,9,Beauty,9165,"Long-lasting effect with no side effects, totally satisfied."
+1087,49,Male,40879,03-04-2025,9,Sports,11615,"Lightweight, comfortable, and perfect for daily sports activities."
+1088,32,Female,54558,24-05-2025,5,Sports,8756,Sturdy build and gives excellent grip during intense workouts.
+1089,45,Male,69556,26-05-2025,6,Appliances,6961,value for money with all the essential features
+1090,23,Male,44240,02-05-2025,1,Appliances,15853, performance is decent but the noice level is slightly high during operation
+1091,20,Female,82003,29-05-2025,7,Electronics,14588,Excellent performance with fast processing and smooth user experience.
+1092,59,Male,76718,23-05-2025,7,Electronics,7706,Crystal clear display and sound quality makes it totally worth buying.
+1093,52,Female,99951,01-06-2025,7,Appliances,8054,"build quality is excellent,works smoothly"
+1094,25,Male,32510,03-04-2025,2,Beauty,11352,Caused breakouts and skin irritation within a few days of use.
+1095,25,Female,23060,24-05-2025,7,Sports,3518,Material quality is poor and got damaged within a few uses.
+1096,52,Male,46980,06-05-2025,3,Sports,3341,Looks good but lacks proper cushioning and support for sports.
+1097,35,Female,39543,08-04-2025,4,Electronics,7010,Excellent performance with fast processing and smooth user experience.
+1098,27,Female,47979,21-04-2025,10,Appliances,10012, performance is decent but the noice level is slightly high during operation
+1099,27,Male,87426,20-05-2025,4,Beauty,12995,"The product is overhyped, didn’t show any visible difference."
+1100,22,Female,76647,13-04-2025,8,Fashion,4865,The material feels cheap and started fading after one wash.
+1101,59,Male,24849,19-04-2025,5,Sports,14479,The product is okay but didn’t meet my high expectations.
+1102,50,Male,69226,24-05-2025,8,Fashion,1779,Looks stylish but the fitting could have been better.
+1103,26,Female,22544,25-04-2025,7,Appliances,4661,"build quality is excellent,works smoothly"
+1104,32,Male,94651,02-05-2025,7,Fashion,1124,Looks stylish but the fitting could have been better.
+1105,53,Male,35433,21-04-2025,2,Beauty,925,Caused breakouts and skin irritation within a few days of use.
+1106,43,Male,78138,15-04-2025,7,Electronics,18750,Crystal clear display and sound quality makes it totally worth buying.
+1107,31,Male,83067,19-05-2025,4,Books,11960,Overrated book with repetitive content and no fresh ideas.
+1108,50,Male,69231,10-04-2025,10,Beauty,17316,Very greasy and the fragrance is too strong to handle.
+1109,43,Male,96560,14-05-2025,10,Appliances,3128,compact design with powerful performance
+1110,58,Male,42338,13-05-2025,10,Electronics,10489,"Average build quality, works fine but feels a bit outdated."
+1111,60,Female,85123,29-05-2025,10,Electronics,19080,Started lagging and heating up just after a few weeks of use.
+1112,56,Male,89790,05-04-2025,7,Sports,14401,The product is okay but didn’t meet my high expectations.
+1113,45,Female,71002,21-04-2025,10,Beauty,2664,"Long-lasting effect with no side effects, totally satisfied."
+1114,35,Male,33834,01-05-2025,10,Books,18213,Beautifully written with deep life lessons and relatable characters.
+1115,25,Male,67151,30-04-2025,9,Sports,11659,"Lightweight, comfortable, and perfect for daily sports activities."
+1116,22,Female,34595,18-04-2025,9,Beauty,16629,"Long-lasting effect with no side effects, totally satisfied."
+1117,34,Female,58237,01-06-2025,8,Fashion,13700,The material feels cheap and started fading after one wash.
+1118,25,Female,28357,18-05-2025,10,Fashion,6548,The material feels cheap and started fading after one wash.
+1119,24,Female,76414,10-04-2025,2,Fashion,6869,The fashion item fits perfectly and the quality is excellent.
+1120,47,Female,56191,07-04-2025,5,Electronics,17476,Excellent performance with fast processing and smooth user experience.
+1121,49,Female,99377,15-04-2025,1,Fashion,14016,The fashion item fits perfectly and the quality is excellent.
+1122,22,Female,45414,05-04-2025,2,Appliances,8601,"looks stylish but functionality is poor,service support is terrible"
+1123,34,Male,58992,17-05-2025,7,Books,3890,Beautifully written with deep life lessons and relatable characters.
+1124,24,Male,23401,03-04-2025,2,Fashion,790,Received a totally different product from what was shown online.
+1125,24,Female,50049,29-05-2025,1,Fashion,11005,The fashion item fits perfectly and the quality is excellent.
+1126,46,Male,22013,24-04-2025,6,Beauty,3497,"The product is overhyped, didn’t show any visible difference."
+1127,50,Male,79731,26-05-2025,10,Fashion,18697,Looks stylish but the fitting could have been better.
+1128,45,Female,66287,09-04-2025,10,Electronics,13149,Started lagging and heating up just after a few weeks of use.
+1129,22,Female,84973,18-05-2025,8,Appliances,6268,"build quality is excellent,works smoothly"
+1130,39,Male,97103,30-05-2025,7,Appliances,18962,value for money with all the essential features
+1131,43,Male,23596,07-04-2025,3,Appliances,19994,takes too long to complete the tasks and overheats
+1132,24,Male,79130,22-04-2025,3,Books,18625,Overrated book with repetitive content and no fresh ideas.
+1133,54,Male,90030,14-04-2025,1,Electronics,2418,Started lagging and heating up just after a few weeks of use.
+1134,49,Male,46554,21-05-2025,6,Sports,17794,The product is okay but didn’t meet my high expectations.
+1135,51,Female,21851,30-05-2025,10,Books,19789,Poorly written with a confusing plot and no clear direction.
+1136,29,Female,59251,23-05-2025,10,Fashion,13478,The material feels cheap and started fading after one wash.
+1137,33,Male,64728,25-04-2025,10,Beauty,12077,Very greasy and the fragrance is too strong to handle.
+1138,52,Female,37846,04-05-2025,2,Beauty,2925,Gives an instant glow and feels super light on skin
+1139,55,Female,59839,03-05-2025,1,Electronics,11917,The electronic product works flawlessly and is worth the price.
+1140,35,Male,25690,08-05-2025,4,Beauty,12512,"The product is overhyped, didn’t show any visible difference."
+1141,42,Female,57873,25-05-2025,8,Electronics,4619,Started lagging and heating up just after a few weeks of use.
+1142,33,Female,99609,27-04-2025,9,Appliances,9410,"build quality is excellent,works smoothly"
+1143,22,Male,93235,08-04-2025,1,Electronics,17186,Started lagging and heating up just after a few weeks of use.
+1144,22,Male,27368,19-05-2025,8,Appliances,18092,value for money with all the essential features
+1145,45,Female,30623,21-05-2025,8,Fashion,7602,The material feels cheap and started fading after one wash.
+1146,52,Male,27447,20-05-2025,2,Beauty,8618,Caused breakouts and skin irritation within a few days of use.
+1147,55,Male,91506,18-05-2025,8,Beauty,8029,Very greasy and the fragrance is too strong to handle.
+1148,23,Female,90510,21-05-2025,3,Books,14821,The book was insightful and exceeded my expectations.
+1149,53,Female,56374,11-05-2025,5,Fashion,14918,The fabric quality is excellent and feels very comfortable to wear.
+1150,53,Male,53245,20-04-2025,1,Beauty,2829,Caused breakouts and skin irritation within a few days of use.
+1151,26,Female,81180,27-05-2025,3,Electronics,934,The electronic product works flawlessly and is worth the price.
+1152,54,Male,50363,30-05-2025,1,Books,2455,Poorly written with a confusing plot and no clear direction.
+1153,47,Male,25145,27-04-2025,9,Beauty,14709,Very greasy and the fragrance is too strong to handle.
+1154,22,Female,85631,05-04-2025,7,Books,18172,The storyline is gripping and kept me hooked till the last page.
+1155,35,Male,48284,11-04-2025,6,Appliances,1669,value for money with all the essential features
+1156,42,Male,89935,03-05-2025,7,Books,8711,Beautifully written with deep life lessons and relatable characters.
+1157,43,Male,61066,20-04-2025,2,Appliances,14229,takes too long to complete the tasks and overheats
+1158,24,Female,34978,18-05-2025,2,Electronics,12822,The electronic product works flawlessly and is worth the price.
+1159,43,Female,66078,25-04-2025,3,Sports,16396,The sports equipment is durable and performs well.
+1160,48,Female,77823,19-04-2025,1,Electronics,13039,The electronic product works flawlessly and is worth the price.
+1161,36,Male,88333,11-05-2025,10,Electronics,11566,"Average build quality, works fine but feels a bit outdated."
+1162,21,Female,77640,25-04-2025,9,Appliances,15535, performance is decent but the noice level is slightly high during operation
+1163,45,Male,24868,03-04-2025,1,Sports,13634,Looks good but lacks proper cushioning and support for sports.
+1164,25,Male,56735,21-04-2025,9,Appliances,12160,compact design with powerful performance
+1165,54,Male,24378,05-05-2025,7,Electronics,13714,Crystal clear display and sound quality makes it totally worth buying.
+1166,53,Female,69878,31-05-2025,2,Sports,710,The sports equipment is durable and performs well.
+1167,27,Female,70552,30-05-2025,9,Beauty,782,"Long-lasting effect with no side effects, totally satisfied."
+1168,37,Female,38100,24-04-2025,10,Books,8845,Poorly written with a confusing plot and no clear direction.
+1169,39,Male,51475,29-04-2025,3,Fashion,5206,Received a totally different product from what was shown online.
+1170,22,Female,93752,07-05-2025,3,Sports,16401,The sports equipment is durable and performs well.
+1171,39,Male,59131,24-04-2025,10,Sports,6910,"Lightweight, comfortable, and perfect for daily sports activities."
+1172,60,Female,25395,26-04-2025,3,Fashion,6322,The fashion item fits perfectly and the quality is excellent.
+1173,23,Female,71554,26-04-2025,4,Sports,9130,Sturdy build and gives excellent grip during intense workouts.
+1174,54,Male,51932,27-05-2025,1,Appliances,11974, performance is decent but the noice level is slightly high during operation
+1175,20,Female,96396,17-04-2025,8,Fashion,3480,The material feels cheap and started fading after one wash.
+1176,47,Female,26823,17-04-2025,4,Beauty,10134,"Perfect for dialy use, blends well and smells amazing"
+1177,41,Female,46120,25-05-2025,8,Books,16251,The storyline is gripping and kept me hooked till the last page.
+1178,30,Female,80921,31-05-2025,4,Sports,10864,Sturdy build and gives excellent grip during intense workouts.
+1179,36,Female,89698,12-05-2025,2,Electronics,2850,The electronic product works flawlessly and is worth the price.
+1180,58,Male,70944,28-05-2025,7,Books,13044,Beautifully written with deep life lessons and relatable characters.
+1181,37,Male,55824,14-04-2025,3,Books,2468,Overrated book with repetitive content and no fresh ideas.
+1182,60,Male,72661,14-05-2025,3,Sports,17436,Looks good but lacks proper cushioning and support for sports.
+1183,59,Male,74763,15-04-2025,3,Beauty,13787,Caused breakouts and skin irritation within a few days of use.
+1184,21,Female,26650,10-05-2025,3,Books,1691,The book was insightful and exceeded my expectations.
+1185,25,Male,60237,03-04-2025,1,Sports,9386,Looks good but lacks proper cushioning and support for sports.
+1186,54,Male,84434,19-05-2025,2,Beauty,7949,Caused breakouts and skin irritation within a few days of use.
+1187,54,Male,64781,05-05-2025,6,Sports,4965,The product is okay but didn’t meet my high expectations.
+1188,19,Female,45394,13-05-2025,4,Beauty,17813,"Perfect for dialy use, blends well and smells amazing"
+1189,19,Female,84500,24-04-2025,8,Electronics,5874,Started lagging and heating up just after a few weeks of use.
+1190,60,Male,54102,19-05-2025,3,Books,4628,Overrated book with repetitive content and no fresh ideas.
+1191,34,Male,75050,04-04-2025,10,Beauty,6679,Very greasy and the fragrance is too strong to handle.
+1192,43,Female,94187,26-04-2025,4,Books,3576,The storyline is gripping and kept me hooked till the last page.
+1193,34,Female,71561,07-04-2025,4,Beauty,2172,"Perfect for dialy use, blends well and smells amazing"
+1194,41,Male,67878,23-04-2025,7,Electronics,16981,Crystal clear display and sound quality makes it totally worth buying.
+1195,29,Male,78879,17-05-2025,9,Books,7351,Beautifully written with deep life lessons and relatable characters.
+1196,32,Female,57407,06-05-2025,8,Beauty,15114,"Average results,works okay but nothing extraodinary"
+1197,35,Female,48878,25-04-2025,7,Fashion,14977,The fabric quality is excellent and feels very comfortable to wear.
+1198,41,Male,85159,10-04-2025,5,Sports,18497,The product is okay but didn’t meet my high expectations.
+1199,38,Female,66175,31-05-2025,8,Electronics,2749,Started lagging and heating up just after a few weeks of use.
+1200,45,Male,70182,29-04-2025,7,Electronics,2635,Crystal clear display and sound quality makes it totally worth buying.
+1201,20,Male,77221,13-04-2025,10,Beauty,11176,Very greasy and the fragrance is too strong to handle.
+1202,44,Male,41277,07-05-2025,5,Fashion,2506,Received a totally different product from what was shown online.
+1203,39,Male,41458,25-05-2025,8,Appliances,12205,compact design with powerful performance
+1204,52,Male,35710,11-04-2025,3,Beauty,4840,Caused breakouts and skin irritation within a few days of use.
+1205,53,Male,62897,23-05-2025,10,Appliances,2637,compact design with powerful performance
+1206,55,Male,32904,28-05-2025,5,Electronics,2046,Looks good but the product stopped working unexpectedly within months
+1207,41,Male,96078,10-05-2025,7,Electronics,10719,Crystal clear display and sound quality makes it totally worth buying.
+1208,49,Male,87159,29-05-2025,10,Beauty,17852,Very greasy and the fragrance is too strong to handle.
+1209,29,Female,32986,03-04-2025,7,Electronics,7972,Excellent performance with fast processing and smooth user experience.
+1210,58,Female,89552,11-04-2025,7,Beauty,1665,"Average results,works okay but nothing extraodinary"
+1211,59,Female,97848,23-04-2025,3,Electronics,4880,The electronic product works flawlessly and is worth the price.
+1212,21,Male,42015,28-05-2025,8,Sports,8800,The product is okay but didn’t meet my high expectations.
+1213,18,Female,86752,22-04-2025,9,Electronics,1278,Started lagging and heating up just after a few weeks of use.
+1214,48,Male,82293,10-05-2025,8,Electronics,10594,Crystal clear display and sound quality makes it totally worth buying.
+1215,50,Male,62476,30-05-2025,8,Electronics,19990,Crystal clear display and sound quality makes it totally worth buying.
+1216,45,Female,64931,19-05-2025,3,Sports,5893,The sports equipment is durable and performs well.
+1217,43,Female,20997,21-04-2025,8,Electronics,11137,Started lagging and heating up just after a few weeks of use.
+1218,35,Female,46715,26-05-2025,8,Electronics,19470,Started lagging and heating up just after a few weeks of use.
+1219,22,Female,55758,24-05-2025,2,Fashion,19054,The fashion item fits perfectly and the quality is excellent.
+1220,39,Female,61223,24-05-2025,7,Books,5489,The storyline is gripping and kept me hooked till the last page.
+1221,26,Female,43059,15-04-2025,3,Books,16722,The book was insightful and exceeded my expectations.
+1222,26,Female,88673,15-05-2025,9,Beauty,19170,"Long-lasting effect with no side effects, totally satisfied."
+1223,28,Female,92189,05-05-2025,5,Beauty,11444,"Perfect for dialy use, blends well and smells amazing"
+1224,45,Female,38484,13-05-2025,3,Fashion,13264,The fashion item fits perfectly and the quality is excellent.
+1225,49,Male,49849,12-04-2025,2,Appliances,13791,takes too long to complete the tasks and overheats
+1226,27,Female,86343,06-05-2025,10,Sports,10096,Material quality is poor and got damaged within a few uses.
+1227,19,Female,79998,04-04-2025,7,Sports,7253,Material quality is poor and got damaged within a few uses.
+1228,26,Male,24393,31-05-2025,9,Sports,15039,"Lightweight, comfortable, and perfect for daily sports activities."
+1229,54,Male,92030,30-05-2025,4,Beauty,4644,"The product is overhyped, didn’t show any visible difference."
+1230,42,Female,25104,05-05-2025,9,Electronics,9244,Started lagging and heating up just after a few weeks of use.
+1231,31,Male,86734,05-04-2025,9,Electronics,2080,Crystal clear display and sound quality makes it totally worth buying.
+1232,21,Male,94406,20-04-2025,7,Books,16368,Beautifully written with deep life lessons and relatable characters.
+1233,19,Female,31015,11-05-2025,6,Books,19328,The storyline is gripping and kept me hooked till the last page.
+1234,40,Female,75377,19-05-2025,2,Sports,17726,The sports equipment is durable and performs well.
+1235,34,Male,64078,25-04-2025,4,Beauty,6127,"The product is overhyped, didn’t show any visible difference."
+1236,40,Female,38891,27-04-2025,6,Beauty,10847,"Perfect for dialy use, blends well and smells amazing"
+1237,29,Male,75365,07-05-2025,7,Appliances,2165,value for money with all the essential features
+1238,60,Female,37919,28-04-2025,9,Fashion,6667,The material feels cheap and started fading after one wash.
+1239,42,Female,56692,10-05-2025,1,Appliances,17104,"stopped working properly within two months, very disappointed with durability"
+1240,29,Male,81146,03-04-2025,10,Sports,13462,"Lightweight, comfortable, and perfect for daily sports activities."
+1241,19,Male,57172,28-04-2025,3,Appliances,8175,takes too long to complete the tasks and overheats
+1242,31,Female,94180,03-04-2025,4,Sports,9647,Sturdy build and gives excellent grip during intense workouts.
+1243,24,Male,34868,22-05-2025,4,Books,11529,Overrated book with repetitive content and no fresh ideas.
+1244,32,Male,76589,24-05-2025,7,Beauty,19493,Very greasy and the fragrance is too strong to handle.
+1245,37,Male,97039,17-05-2025,7,Books,2694,Beautifully written with deep life lessons and relatable characters.
+1246,40,Female,84341,05-05-2025,3,Appliances,1097,"looks stylish but functionality is poor,service support is terrible"
+1247,58,Male,81533,30-05-2025,4,Fashion,3333,Received a totally different product from what was shown online.
+1248,39,Female,71319,17-04-2025,8,Books,8969,Poorly written with a confusing plot and no clear direction.
+1249,50,Female,40478,22-04-2025,7,Fashion,14764,The fabric quality is excellent and feels very comfortable to wear.
+1250,55,Male,32447,11-05-2025,1,Electronics,13733,Started lagging and heating up just after a few weeks of use.
+1251,28,Male,46522,17-04-2025,2,Sports,13901,Looks good but lacks proper cushioning and support for sports.
+1252,52,Male,68919,04-05-2025,10,Beauty,12258,Very greasy and the fragrance is too strong to handle.
+1253,28,Male,29957,15-04-2025,1,Beauty,8583,Caused breakouts and skin irritation within a few days of use.
+1254,54,Male,65476,29-05-2025,4,Sports,9266,Looks good but lacks proper cushioning and support for sports.
+1255,36,Female,33187,05-05-2025,6,Books,8960,The storyline is gripping and kept me hooked till the last page.
+1256,60,Female,52750,24-05-2025,9,Electronics,13116,Started lagging and heating up just after a few weeks of use.
+1257,44,Female,97873,23-04-2025,7,Appliances,10431,"build quality is excellent,works smoothly"
+1258,52,Male,72699,22-05-2025,4,Fashion,16256,Received a totally different product from what was shown online.
+1259,30,Female,31361,20-05-2025,7,Sports,8603,Material quality is poor and got damaged within a few uses.
+1260,60,Female,41895,01-05-2025,8,Electronics,597,Started lagging and heating up just after a few weeks of use.
+1261,60,Female,65218,25-04-2025,8,Books,10359,Poorly written with a confusing plot and no clear direction.
+1262,32,Male,97120,09-04-2025,2,Electronics,8099,Looks good but the product stopped working unexpectedly within months
+1263,60,Male,76413,06-05-2025,3,Electronics,10951,Looks good but the product stopped working unexpectedly within months
+1264,22,Female,95135,12-05-2025,3,Appliances,15731,"looks stylish but functionality is poor,service support is terrible"
+1265,39,Male,44094,19-04-2025,1,Books,626,Poorly written with a confusing plot and no clear direction.
+1266,36,Male,45348,13-05-2025,7,Books,5724,Beautifully written with deep life lessons and relatable characters.
+1267,52,Male,46723,24-04-2025,1,Books,2014,Poorly written with a confusing plot and no clear direction.
+1268,24,Male,31550,29-05-2025,1,Fashion,16703,The material feels cheap and started fading after one wash.
+1269,31,Female,40432,03-04-2025,5,Fashion,10600,The fabric quality is excellent and feels very comfortable to wear.
+1270,40,Female,74941,08-05-2025,8,Beauty,4700,"Average results,works okay but nothing extraodinary"
+1271,47,Female,67972,06-04-2025,2,Books,5696,The book was insightful and exceeded my expectations.
+1272,34,Female,78079,05-04-2025,4,Sports,9134,Sturdy build and gives excellent grip during intense workouts.
+1273,48,Female,30177,28-04-2025,7,Sports,15307,Material quality is poor and got damaged within a few uses.
+1274,58,Male,82669,20-04-2025,10,Fashion,16202,Looks stylish but the fitting could have been better.
+1275,58,Male,26451,07-04-2025,8,Beauty,4473,Very greasy and the fragrance is too strong to handle.
+1276,32,Female,51427,22-05-2025,8,Appliances,13968,"build quality is excellent,works smoothly"
+1277,59,Female,85880,27-05-2025,5,Appliances,10951,"energy efficient and user-friendly, totally worth the prize"
+1278,58,Male,37656,17-05-2025,1,Appliances,16861, performance is decent but the noice level is slightly high during operation
+1279,34,Male,25615,21-04-2025,6,Beauty,10603,"The product is overhyped, didn’t show any visible difference."
+1280,46,Female,42772,04-04-2025,9,Electronics,3768,Started lagging and heating up just after a few weeks of use.
+1281,24,Female,64809,01-05-2025,3,Fashion,5324,The fashion item fits perfectly and the quality is excellent.
+1282,35,Male,70387,05-05-2025,5,Fashion,8563,Received a totally different product from what was shown online.
+1283,25,Female,24253,19-04-2025,8,Appliances,14197,"build quality is excellent,works smoothly"
+1284,57,Male,48529,03-05-2025,10,Beauty,17210,Very greasy and the fragrance is too strong to handle.
+1285,48,Female,22879,29-04-2025,1,Sports,5974,The sports equipment is durable and performs well.
+1286,22,Male,36322,29-05-2025,5,Sports,1830,The product is okay but didn’t meet my high expectations.
+1287,54,Male,79535,03-05-2025,9,Electronics,18669,Crystal clear display and sound quality makes it totally worth buying.
+1288,19,Male,86127,19-04-2025,9,Sports,17565,"Lightweight, comfortable, and perfect for daily sports activities."
+1289,18,Male,68781,25-05-2025,4,Books,18610,Overrated book with repetitive content and no fresh ideas.
+1290,30,Male,93269,09-05-2025,8,Fashion,16293,Looks stylish but the fitting could have been better.
+1291,36,Female,87207,11-05-2025,1,Fashion,5298,The fashion item fits perfectly and the quality is excellent.
+1292,38,Female,61157,05-05-2025,9,Sports,13105,Material quality is poor and got damaged within a few uses.
+1293,37,Female,36058,28-05-2025,7,Beauty,9747,"Average results,works okay but nothing extraodinary"
+1294,23,Male,22689,23-05-2025,10,Sports,5473,"Lightweight, comfortable, and perfect for daily sports activities."
+1295,47,Male,62384,11-04-2025,6,Books,17895,Beautifully written with deep life lessons and relatable characters.
+1296,34,Female,73464,19-04-2025,4,Fashion,3938,The fabric quality is excellent and feels very comfortable to wear.
+1297,41,Female,89246,02-05-2025,2,Electronics,3102,The electronic product works flawlessly and is worth the price.
+1298,37,Female,57524,17-05-2025,4,Appliances,1281,"energy efficient and user-friendly, totally worth the prize"
+1299,46,Female,90342,26-04-2025,2,Beauty,11133,Gives an instant glow and feels super light on skin
+1300,43,Male,54365,20-04-2025,7,Fashion,4793,Looks stylish but the fitting could have been better.
+1301,50,Female,71183,30-04-2025,1,Appliances,1939,"stopped working properly within two months, very disappointed with durability"
+1302,43,Male,45811,12-04-2025,1,Appliances,5170, performance is decent but the noice level is slightly high during operation
+1303,28,Female,62759,19-04-2025,5,Sports,10097,Sturdy build and gives excellent grip during intense workouts.
+1304,33,Female,99188,05-04-2025,1,Appliances,10461,"stopped working properly within two months, very disappointed with durability"
+1305,19,Male,63886,03-04-2025,7,Fashion,15932,Looks stylish but the fitting could have been better.
+1306,45,Female,42322,03-04-2025,1,Books,1780,The book was insightful and exceeded my expectations.
+1307,47,Female,86246,20-05-2025,1,Books,6798,The book was insightful and exceeded my expectations.
+1308,42,Male,83524,03-05-2025,9,Fashion,15535,Looks stylish but the fitting could have been better.
+1309,28,Female,47115,01-05-2025,10,Sports,16692,Material quality is poor and got damaged within a few uses.
+1310,22,Male,34639,29-05-2025,5,Fashion,19797,Received a totally different product from what was shown online.
+1311,38,Female,26374,09-04-2025,3,Electronics,13867,Excellent performance with fast processing and smooth user experience.
+1312,55,Female,50387,13-04-2025,1,Beauty,6578,Gives an instant glow and feels super light on skin
+1313,50,Female,68111,22-05-2025,1,Books,8865,The book was insightful and exceeded my expectations.
+1314,34,Female,68959,28-04-2025,7,Appliances,17463,"build quality is excellent,works smoothly"
+1315,38,Female,35371,03-04-2025,4,Books,3836,The storyline is gripping and kept me hooked till the last page.
+1316,33,Female,65308,25-04-2025,5,Books,6010,The storyline is gripping and kept me hooked till the last page.
+1317,27,Female,51468,11-05-2025,6,Beauty,16029,"Perfect for dialy use, blends well and smells amazing"
+1318,19,Female,49428,27-04-2025,10,Beauty,18947,"Long-lasting effect with no side effects, totally satisfied."
+1319,55,Male,77286,13-04-2025,3,Sports,2330,Looks good but lacks proper cushioning and support for sports.
+1320,59,Male,84673,21-05-2025,1,Books,10524,Poorly written with a confusing plot and no clear direction.
+1321,34,Male,32192,02-05-2025,7,Electronics,10539,Crystal clear display and sound quality makes it totally worth buying.
+1322,20,Male,62453,13-04-2025,2,Beauty,16096,Caused breakouts and skin irritation within a few days of use.
+1323,59,Male,44030,04-04-2025,7,Sports,18053,The product is okay but didn’t meet my high expectations.
+1324,37,Female,92660,08-05-2025,5,Books,8843,The storyline is gripping and kept me hooked till the last page.
+1325,52,Female,34901,28-04-2025,5,Sports,4452,Sturdy build and gives excellent grip during intense workouts.
+1326,48,Male,94791,09-04-2025,9,Books,17989,Beautifully written with deep life lessons and relatable characters.
+1327,54,Male,22481,03-04-2025,10,Books,16742,Beautifully written with deep life lessons and relatable characters.
+1328,45,Male,46384,08-05-2025,7,Electronics,671,Crystal clear display and sound quality makes it totally worth buying.
+1329,34,Female,68607,20-05-2025,2,Books,7326,The book was insightful and exceeded my expectations.
+1330,36,Female,28378,15-04-2025,6,Appliances,4830,"energy efficient and user-friendly, totally worth the prize"
+1331,31,Male,35841,13-04-2025,9,Sports,18987,"Lightweight, comfortable, and perfect for daily sports activities."
+1332,21,Male,63125,19-04-2025,5,Books,4775,Overrated book with repetitive content and no fresh ideas.
+1333,33,Male,43257,08-04-2025,10,Fashion,12299,Looks stylish but the fitting could have been better.
+1334,21,Male,81778,06-05-2025,10,Sports,4036,"Lightweight, comfortable, and perfect for daily sports activities."
+1335,37,Male,66017,16-04-2025,1,Beauty,17592,Caused breakouts and skin irritation within a few days of use.
+1336,28,Male,89484,20-04-2025,6,Sports,14036,The product is okay but didn’t meet my high expectations.
+1337,37,Female,86818,18-05-2025,1,Electronics,1588,The electronic product works flawlessly and is worth the price.
+1338,23,Male,98862,09-04-2025,9,Beauty,7900,Very greasy and the fragrance is too strong to handle.
+1339,47,Male,83951,03-05-2025,5,Appliances,15586,value for money with all the essential features
+1340,58,Male,70752,15-04-2025,5,Fashion,2353,Received a totally different product from what was shown online.
+1341,56,Male,70467,07-05-2025,5,Electronics,9776,Looks good but the product stopped working unexpectedly within months
+1342,49,Male,42200,25-04-2025,9,Sports,19693,"Lightweight, comfortable, and perfect for daily sports activities."
+1343,58,Male,78892,16-04-2025,10,Books,9856,Beautifully written with deep life lessons and relatable characters.
+1344,53,Male,71026,03-05-2025,4,Electronics,12010,Looks good but the product stopped working unexpectedly within months
+1345,43,Male,67048,13-05-2025,7,Appliances,17522,value for money with all the essential features
+1346,56,Female,89741,02-05-2025,3,Sports,16202,The sports equipment is durable and performs well.
+1347,57,Female,85458,17-04-2025,9,Sports,1258,Material quality is poor and got damaged within a few uses.
+1348,28,Male,49382,22-05-2025,4,Sports,9256,Looks good but lacks proper cushioning and support for sports.
+1349,21,Female,43765,07-05-2025,7,Sports,18378,Material quality is poor and got damaged within a few uses.
+1350,21,Female,85819,13-05-2025,2,Beauty,11783,Gives an instant glow and feels super light on skin
+1351,26,Female,60799,11-04-2025,5,Appliances,18440,"energy efficient and user-friendly, totally worth the prize"
+1352,36,Female,49698,27-04-2025,1,Sports,16188,The sports equipment is durable and performs well.
+1353,21,Male,73169,15-04-2025,4,Appliances,19789,takes too long to complete the tasks and overheats
+1354,39,Female,84682,23-05-2025,7,Fashion,19401,The fabric quality is excellent and feels very comfortable to wear.
+1355,50,Female,47470,05-04-2025,6,Electronics,668,Excellent performance with fast processing and smooth user experience.
+1356,55,Male,50900,17-04-2025,3,Beauty,14806,Caused breakouts and skin irritation within a few days of use.
+1357,53,Male,76500,08-04-2025,7,Electronics,2334,Crystal clear display and sound quality makes it totally worth buying.
+1358,50,Female,26313,09-04-2025,2,Electronics,13237,The electronic product works flawlessly and is worth the price.
+1359,36,Female,80718,29-04-2025,8,Sports,958,Material quality is poor and got damaged within a few uses.
+1360,44,Female,60210,13-04-2025,3,Appliances,18346,"looks stylish but functionality is poor,service support is terrible"
+1361,30,Male,43653,03-04-2025,5,Beauty,3506,"The product is overhyped, didn’t show any visible difference."
+1362,41,Male,98464,10-05-2025,5,Electronics,9915,Looks good but the product stopped working unexpectedly within months
+1363,50,Female,68270,16-04-2025,2,Beauty,6373,Gives an instant glow and feels super light on skin
+1364,50,Female,35329,17-04-2025,10,Sports,518,Looks good but lacks proper cushioning and support for sports.
+1365,20,Female,41861,28-05-2025,1,Appliances,4875,"stopped working properly within two months, very disappointed with durability"
+1366,24,Female,51301,28-05-2025,10,Beauty,11541,Caused breakouts and skin irritation within a few days of use.
+1367,26,Male,76377,13-04-2025,1,Electronics,10642,Looks good but the product stopped working unexpectedly within months
+1368,53,Male,63833,31-05-2025,4,Beauty,14145,"The product is overhyped, didn’t show any visible difference."
+1369,56,Female,95825,18-05-2025,8,Electronics,730,Started lagging and heating up just after a few weeks of use.
+1370,56,Female,31608,26-04-2025,7,Beauty,11847,"Average results,works okay but nothing extraodinary"
+1371,21,Male,82204,25-05-2025,4,Books,15012,Overrated book with repetitive content and no fresh ideas.
+1372,56,Female,75629,28-04-2025,8,Beauty,12604,"Average results,works okay but nothing extraodinary"
+1373,58,Male,37186,25-05-2025,9,Electronics,16474,Crystal clear display and sound quality makes it totally worth buying.
+1374,38,Female,47483,24-05-2025,10,Books,4951,Poorly written with a confusing plot and no clear direction.
+1375,26,Male,58021,16-05-2025,7,Beauty,7611,Very greasy and the fragrance is too strong to handle.
+1376,37,Female,21045,12-04-2025,7,Fashion,14439,The material feels cheap and started fading after one wash.
+1377,33,Female,78936,19-04-2025,4,Electronics,16571,Excellent performance with fast processing and smooth user experience.
+1378,26,Female,80169,26-04-2025,7,Books,6581,The storyline is gripping and kept me hooked till the last page.
+1379,24,Female,72552,22-04-2025,8,Beauty,816,"Long-lasting effect with no side effects, totally satisfied."
+1380,52,Male,38141,03-04-2025,10,Appliances,9827,compact design with powerful performance
+1381,31,Female,88533,15-05-2025,9,Electronics,4627,Started lagging and heating up just after a few weeks of use.
+1382,46,Female,51374,02-05-2025,8,Fashion,18839,The material feels cheap and started fading after one wash.
+1383,29,Female,35782,11-05-2025,1,Sports,6762,The sports equipment is durable and performs well.
+1384,47,Female,95746,29-05-2025,5,Books,3256,The storyline is gripping and kept me hooked till the last page.
+1385,45,Male,29576,09-04-2025,1,Sports,17387,Looks good but lacks proper cushioning and support for sports.
+1386,21,Male,52486,05-05-2025,8,Books,18516,Beautifully written with deep life lessons and relatable characters.
+1387,49,Female,97521,05-05-2025,1,Sports,11632,The sports equipment is durable and performs well.
+1388,39,Female,27087,09-04-2025,3,Beauty,2790,Gives an instant glow and feels super light on skin
+1389,19,Male,22248,01-06-2025,5,Books,14506,Overrated book with repetitive content and no fresh ideas.
+1390,45,Male,70386,04-04-2025,10,Sports,7164,"Lightweight, comfortable, and perfect for daily sports activities."
+1391,44,Female,51855,19-05-2025,1,Electronics,9186,The electronic product works flawlessly and is worth the price.
+1392,28,Female,61050,29-05-2025,4,Fashion,14487,The fabric quality is excellent and feels very comfortable to wear.
+1393,43,Male,26173,07-04-2025,1,Appliances,17932, performance is decent but the noice level is slightly high during operation
+1394,31,Male,69914,30-05-2025,1,Fashion,13988,The material feels cheap and started fading after one wash.
+1395,51,Male,94575,14-05-2025,1,Electronics,1699,Looks good but the product stopped working unexpectedly within months
+1396,55,Male,95124,07-05-2025,1,Electronics,779,Looks good but the product stopped working unexpectedly within months
+1397,25,Female,54022,03-05-2025,9,Electronics,11566,Started lagging and heating up just after a few weeks of use.
+1398,34,Female,83736,14-05-2025,4,Sports,9400,Sturdy build and gives excellent grip during intense workouts.
+1399,34,Male,61909,11-05-2025,8,Fashion,16375,Looks stylish but the fitting could have been better.
+1400,45,Female,86766,30-05-2025,1,Beauty,2307,Gives an instant glow and feels super light on skin
+1401,19,Male,56748,01-05-2025,10,Sports,2322,"Lightweight, comfortable, and perfect for daily sports activities."
+1402,20,Male,42980,13-05-2025,9,Electronics,764,Crystal clear display and sound quality makes it totally worth buying.
+1403,48,Female,58019,09-05-2025,4,Electronics,3733,Excellent performance with fast processing and smooth user experience.
+1404,29,Male,38365,21-04-2025,3,Sports,10298,Looks good but lacks proper cushioning and support for sports.
+1405,49,Female,57473,26-04-2025,5,Sports,18723,Sturdy build and gives excellent grip during intense workouts.
+1406,26,Male,36238,17-05-2025,5,Books,1256,Overrated book with repetitive content and no fresh ideas.
+1407,57,Male,91803,17-04-2025,4,Appliances,10034,takes too long to complete the tasks and overheats
+1408,55,Female,83506,13-05-2025,1,Electronics,3365,The electronic product works flawlessly and is worth the price.
+1409,25,Male,64149,30-05-2025,5,Electronics,6011,Looks good but the product stopped working unexpectedly within months
+1410,40,Male,65314,27-05-2025,6,Beauty,7736,"The product is overhyped, didn’t show any visible difference."
+1411,39,Female,84973,14-05-2025,9,Books,13076,Poorly written with a confusing plot and no clear direction.
+1412,57,Female,94096,27-04-2025,3,Fashion,17718,The fashion item fits perfectly and the quality is excellent.
+1413,36,Female,38927,23-05-2025,3,Books,8312,The book was insightful and exceeded my expectations.
+1414,28,Female,75736,08-05-2025,5,Electronics,15218,Excellent performance with fast processing and smooth user experience.
+1415,43,Female,99773,13-04-2025,6,Appliances,863,"energy efficient and user-friendly, totally worth the prize"
+1416,59,Male,34201,12-04-2025,8,Beauty,15613,Very greasy and the fragrance is too strong to handle.
+1417,46,Male,70204,24-05-2025,9,Appliances,19601,compact design with powerful performance
+1418,18,Female,46934,03-05-2025,7,Electronics,17016,Excellent performance with fast processing and smooth user experience.
+1419,52,Male,91577,16-04-2025,6,Books,15342,Beautifully written with deep life lessons and relatable characters.
+1420,18,Male,38621,26-05-2025,5,Books,5920,Overrated book with repetitive content and no fresh ideas.
+1421,35,Female,48079,08-04-2025,4,Books,7176,The storyline is gripping and kept me hooked till the last page.
+1422,24,Female,58403,24-04-2025,2,Beauty,7160,Gives an instant glow and feels super light on skin
+1423,23,Female,78390,11-05-2025,6,Beauty,13078,"Average results,works okay but nothing extraodinary"
+1424,18,Female,80542,16-04-2025,3,Electronics,2736,Excellent performance with fast processing and smooth user experience.
+1425,50,Male,92332,14-05-2025,4,Beauty,13121,"The product is overhyped, didn’t show any visible difference."
+1426,56,Female,68404,25-05-2025,3,Appliances,7483,"looks stylish but functionality is poor,service support is terrible"
+1427,20,Female,35291,09-04-2025,10,Electronics,7923,Started lagging and heating up just after a few weeks of use.
+1428,45,Female,62409,31-05-2025,9,Electronics,8533,Started lagging and heating up just after a few weeks of use.
+1429,33,Male,63040,26-04-2025,4,Appliances,1027,takes too long to complete the tasks and overheats
+1430,50,Female,95545,02-05-2025,9,Sports,1960,Material quality is poor and got damaged within a few uses.
+1431,51,Male,20864,22-04-2025,9,Fashion,11072,Looks stylish but the fitting could have been better.
+1432,37,Male,97911,28-05-2025,3,Beauty,3055,"The product is overhyped, didn’t show any visible difference."
+1433,47,Female,39185,26-05-2025,3,Books,4031,The book was insightful and exceeded my expectations.
+1434,21,Female,86207,23-04-2025,7,Books,8754,The storyline is gripping and kept me hooked till the last page.
+1435,23,Female,79428,18-04-2025,5,Electronics,3224,Excellent performance with fast processing and smooth user experience.
+1436,60,Male,76979,04-04-2025,2,Books,16879,Poorly written with a confusing plot and no clear direction.
+1437,21,Male,39040,13-05-2025,1,Electronics,9597,Looks good but the product stopped working unexpectedly within months
+1438,59,Female,77923,15-04-2025,8,Fashion,16389,The material feels cheap and started fading after one wash.
+1439,25,Male,41686,31-05-2025,3,Fashion,1249,Received a totally different product from what was shown online.
+1440,59,Male,82917,28-04-2025,1,Fashion,2152,The material feels cheap and started fading after one wash.
+1441,43,Male,81115,27-04-2025,8,Fashion,2730,Looks stylish but the fitting could have been better.
+1442,48,Male,37140,09-05-2025,8,Appliances,2362,compact design with powerful performance
+1443,21,Male,99500,21-04-2025,6,Books,13061,Beautifully written with deep life lessons and relatable characters.
+1444,23,Female,63622,25-04-2025,10,Fashion,9432,The material feels cheap and started fading after one wash.
+1445,58,Male,82132,10-05-2025,9,Beauty,14189,Very greasy and the fragrance is too strong to handle.
+1446,48,Male,85632,22-04-2025,1,Sports,2808,Looks good but lacks proper cushioning and support for sports.
+1447,25,Male,20726,21-05-2025,10,Electronics,11223,"Average build quality, works fine but feels a bit outdated."
+1448,58,Female,63291,05-04-2025,9,Electronics,3059,Started lagging and heating up just after a few weeks of use.
+1449,37,Male,66180,13-04-2025,5,Electronics,11358,Looks good but the product stopped working unexpectedly within months
+1450,22,Female,88838,19-04-2025,3,Books,6999,The book was insightful and exceeded my expectations.
+1451,56,Female,36356,05-04-2025,9,Appliances,7138, performance is decent but the noice level is slightly high during operation
+1452,51,Male,93312,24-04-2025,3,Sports,13886,Looks good but lacks proper cushioning and support for sports.
+1453,39,Female,61113,28-05-2025,9,Sports,4440,Material quality is poor and got damaged within a few uses.
+1454,46,Female,26407,02-05-2025,9,Electronics,2155,Started lagging and heating up just after a few weeks of use.
+1455,52,Female,94081,06-05-2025,10,Books,3239,Poorly written with a confusing plot and no clear direction.
+1456,50,Male,51869,27-05-2025,4,Electronics,15660,Looks good but the product stopped working unexpectedly within months
+1457,32,Female,98582,25-05-2025,6,Appliances,12675,"energy efficient and user-friendly, totally worth the prize"
+1458,32,Female,55727,05-04-2025,7,Fashion,17647,The material feels cheap and started fading after one wash.
+1459,23,Female,36223,06-04-2025,3,Electronics,1682,Excellent performance with fast processing and smooth user experience.
+1460,23,Male,91410,03-04-2025,2,Appliances,3608,takes too long to complete the tasks and overheats
+1461,37,Male,40850,13-04-2025,1,Sports,13069,Looks good but lacks proper cushioning and support for sports.
+1462,23,Male,26009,16-04-2025,5,Beauty,7541,"The product is overhyped, didn’t show any visible difference."
+1463,50,Female,26495,06-05-2025,3,Beauty,5104,Gives an instant glow and feels super light on skin
+1464,41,Male,53497,04-04-2025,7,Fashion,14899,Looks stylish but the fitting could have been better.
+1465,50,Male,89791,28-05-2025,2,Beauty,19745,Caused breakouts and skin irritation within a few days of use.
+1466,42,Female,32870,08-04-2025,2,Electronics,10864,The electronic product works flawlessly and is worth the price.
+1467,51,Female,98897,27-04-2025,9,Beauty,4861,"Long-lasting effect with no side effects, totally satisfied."
+1468,56,Female,75758,06-05-2025,1,Appliances,4983,"stopped working properly within two months, very disappointed with durability"
+1469,30,Male,88122,28-04-2025,10,Beauty,17353,Very greasy and the fragrance is too strong to handle.
+1470,53,Male,53289,12-05-2025,4,Electronics,18751,Looks good but the product stopped working unexpectedly within months
+1471,56,Female,64965,20-05-2025,10,Beauty,10597,Caused breakouts and skin irritation within a few days of use.
+1472,49,Female,65464,08-05-2025,5,Beauty,6158,"Perfect for dialy use, blends well and smells amazing"
+1473,29,Male,70551,29-05-2025,6,Fashion,5106,Looks stylish but the fitting could have been better.
+1474,20,Male,43452,30-04-2025,3,Beauty,6982,"The product is overhyped, didn’t show any visible difference."
+1475,33,Male,80699,15-04-2025,5,Appliances,14307,value for money with all the essential features
+1476,47,Male,38801,22-04-2025,6,Electronics,2593,Crystal clear display and sound quality makes it totally worth buying.
+1477,48,Female,88992,03-04-2025,7,Electronics,6534,Excellent performance with fast processing and smooth user experience.
+1478,40,Male,67283,08-05-2025,6,Electronics,14920,Crystal clear display and sound quality makes it totally worth buying.
+1479,56,Female,37459,08-04-2025,5,Fashion,16708,The fabric quality is excellent and feels very comfortable to wear.
+1480,56,Male,54000,26-04-2025,10,Books,7070,Beautifully written with deep life lessons and relatable characters.
+1481,59,Female,95747,17-04-2025,10,Books,5796,Poorly written with a confusing plot and no clear direction.
+1482,44,Female,89995,14-04-2025,10,Books,13749,Poorly written with a confusing plot and no clear direction.
+1483,45,Female,38677,18-05-2025,3,Books,4645,The book was insightful and exceeded my expectations.
+1484,59,Male,29211,29-04-2025,6,Beauty,6307,"The product is overhyped, didn’t show any visible difference."
+1485,27,Female,65952,20-05-2025,10,Books,18232,Poorly written with a confusing plot and no clear direction.
+1486,52,Male,59231,09-04-2025,2,Fashion,15332,Received a totally different product from what was shown online.
+1487,52,Female,28281,16-05-2025,2,Appliances,4287,"looks stylish but functionality is poor,service support is terrible"
+1488,40,Male,61908,19-05-2025,3,Appliances,14654,takes too long to complete the tasks and overheats
+1489,44,Female,52434,25-05-2025,6,Beauty,16386,"Average results,works okay but nothing extraodinary"
+1490,31,Male,50424,30-04-2025,10,Fashion,2877,Looks stylish but the fitting could have been better.
+1491,56,Female,25689,15-05-2025,6,Beauty,14138,"Average results,works okay but nothing extraodinary"
+1492,51,Male,43599,14-04-2025,7,Beauty,2560,Very greasy and the fragrance is too strong to handle.
+1493,36,Female,38382,15-04-2025,3,Electronics,15351,Excellent performance with fast processing and smooth user experience.
+1494,29,Female,41992,23-04-2025,7,Beauty,15861,"Average results,works okay but nothing extraodinary"
+1495,39,Male,66955,08-05-2025,6,Beauty,7340,Very greasy and the fragrance is too strong to handle.
+1496,33,Female,32814,23-04-2025,8,Appliances,7102,"build quality is excellent,works smoothly"
+1497,39,Female,23395,20-04-2025,10,Electronics,1142,Started lagging and heating up just after a few weeks of use.
+1498,22,Male,59911,27-04-2025,6,Electronics,9526,Crystal clear display and sound quality makes it totally worth buying.
+1499,24,Male,65904,06-05-2025,7,Sports,11702,The product is okay but didn’t meet my high expectations.
+1500,57,Female,25354,25-05-2025,3,Appliances,11624,"looks stylish but functionality is poor,service support is terrible"
+1501,34,Male,75685,16-04-2025,9,Appliances,18734,compact design with powerful performance
+1502,50,Male,41943,08-05-2025,10,Books,15056,Beautifully written with deep life lessons and relatable characters.
+1503,55,Male,67801,01-05-2025,9,Sports,19774,"Lightweight, comfortable, and perfect for daily sports activities."
+1504,41,Female,75674,13-04-2025,2,Books,5855,The book was insightful and exceeded my expectations.
+1505,53,Female,72355,02-05-2025,5,Beauty,19015,"Perfect for dialy use, blends well and smells amazing"
+1506,24,Male,61716,26-05-2025,3,Fashion,19837,Received a totally different product from what was shown online.
+1507,52,Female,62290,10-05-2025,9,Books,2756,Poorly written with a confusing plot and no clear direction.
+1508,18,Female,68023,23-04-2025,10,Beauty,1558,Caused breakouts and skin irritation within a few days of use.
+1509,38,Female,72694,18-04-2025,4,Fashion,4391,The fabric quality is excellent and feels very comfortable to wear.
+1510,23,Female,72860,17-05-2025,7,Fashion,3095,The material feels cheap and started fading after one wash.
+1511,35,Female,68126,10-04-2025,7,Appliances,18333,"build quality is excellent,works smoothly"
+1512,43,Female,54384,31-05-2025,8,Appliances,611,"build quality is excellent,works smoothly"
+1513,55,Female,59162,02-05-2025,3,Beauty,18789,Gives an instant glow and feels super light on skin
+1514,58,Male,58159,24-05-2025,8,Fashion,5172,Looks stylish but the fitting could have been better.
+1515,53,Male,31094,09-04-2025,1,Fashion,13198,Received a totally different product from what was shown online.
+1516,52,Female,36254,18-05-2025,4,Beauty,2199,"Perfect for dialy use, blends well and smells amazing"
+1517,42,Male,78891,01-05-2025,5,Electronics,6962,Looks good but the product stopped working unexpectedly within months
+1518,55,Male,78283,18-04-2025,1,Electronics,18558,Looks good but the product stopped working unexpectedly within months
+1519,43,Male,93495,23-04-2025,5,Sports,14562,The product is okay but didn’t meet my high expectations.
+1520,57,Male,28070,15-04-2025,10,Beauty,16885,Very greasy and the fragrance is too strong to handle.
+1521,32,Male,94277,15-05-2025,6,Fashion,1433,Looks stylish but the fitting could have been better.
+1522,25,Male,54376,29-04-2025,5,Beauty,17769,"The product is overhyped, didn’t show any visible difference."
+1523,18,Male,72357,22-05-2025,6,Fashion,13172,Looks stylish but the fitting could have been better.
+1524,34,Male,80177,17-04-2025,3,Beauty,12738,"The product is overhyped, didn’t show any visible difference."
+1525,26,Male,95293,14-04-2025,1,Beauty,7986,Caused breakouts and skin irritation within a few days of use.
+1526,53,Male,71644,17-04-2025,3,Appliances,5547,takes too long to complete the tasks and overheats
+1527,47,Female,44508,19-05-2025,8,Books,13313,Poorly written with a confusing plot and no clear direction.
+1528,33,Male,95010,20-05-2025,9,Appliances,17264,compact design with powerful performance
+1529,52,Male,91697,18-05-2025,10,Sports,4214,"Lightweight, comfortable, and perfect for daily sports activities."
+1530,36,Female,63093,06-05-2025,6,Books,5123,The storyline is gripping and kept me hooked till the last page.
+1531,55,Female,71930,13-04-2025,5,Beauty,1146,"Perfect for dialy use, blends well and smells amazing"
+1532,50,Male,59155,11-05-2025,3,Appliances,10699,takes too long to complete the tasks and overheats
+1533,26,Male,72823,26-04-2025,10,Sports,12098,"Lightweight, comfortable, and perfect for daily sports activities."
+1534,29,Male,92108,28-05-2025,8,Beauty,18024,Very greasy and the fragrance is too strong to handle.
+1535,41,Male,76547,16-04-2025,6,Appliances,18832,value for money with all the essential features
+1536,41,Female,61746,27-04-2025,4,Fashion,2357,The fabric quality is excellent and feels very comfortable to wear.
+1537,41,Male,41873,04-05-2025,2,Appliances,15479,takes too long to complete the tasks and overheats
+1538,39,Male,88301,14-04-2025,5,Fashion,1618,Received a totally different product from what was shown online.
+1539,45,Male,32888,09-04-2025,5,Books,13853,Overrated book with repetitive content and no fresh ideas.
+1540,56,Male,26160,18-04-2025,5,Electronics,6533,Looks good but the product stopped working unexpectedly within months
+1541,42,Female,44148,08-04-2025,3,Fashion,1078,The fashion item fits perfectly and the quality is excellent.
+1542,37,Female,65812,08-05-2025,5,Fashion,2449,The fabric quality is excellent and feels very comfortable to wear.
+1543,34,Female,63482,12-05-2025,3,Electronics,16657,Excellent performance with fast processing and smooth user experience.
+1544,42,Female,86891,14-05-2025,1,Appliances,19708,"stopped working properly within two months, very disappointed with durability"
+1545,22,Male,46439,16-04-2025,8,Electronics,9468,Crystal clear display and sound quality makes it totally worth buying.
+1546,52,Male,41515,06-05-2025,6,Fashion,17126,Looks stylish but the fitting could have been better.
+1547,59,Female,29683,21-04-2025,2,Books,7546,The book was insightful and exceeded my expectations.
+1548,32,Female,82076,06-04-2025,7,Appliances,3397,"build quality is excellent,works smoothly"
+1549,56,Female,28007,10-05-2025,8,Appliances,6237,"build quality is excellent,works smoothly"
+1550,35,Male,77951,20-05-2025,3,Books,2758,Overrated book with repetitive content and no fresh ideas.
+1551,29,Female,55072,17-04-2025,6,Fashion,5174,The fabric quality is excellent and feels very comfortable to wear.
+1552,59,Male,38516,19-05-2025,6,Fashion,8133,Looks stylish but the fitting could have been better.
+1553,30,Male,86435,04-04-2025,1,Sports,8004,Looks good but lacks proper cushioning and support for sports.
+1554,44,Male,93926,17-04-2025,6,Books,17429,Beautifully written with deep life lessons and relatable characters.
+1555,57,Female,39045,21-05-2025,2,Sports,12521,The sports equipment is durable and performs well.
+1556,24,Female,60995,09-05-2025,3,Beauty,4624,Gives an instant glow and feels super light on skin
+1557,53,Male,29852,05-05-2025,2,Fashion,7202,Received a totally different product from what was shown online.
+1558,58,Male,94390,19-05-2025,10,Appliances,5786,compact design with powerful performance
+1559,53,Female,42003,19-05-2025,5,Appliances,14190,"energy efficient and user-friendly, totally worth the prize"
+1560,33,Female,53658,14-04-2025,7,Beauty,19918,"Average results,works okay but nothing extraodinary"
+1561,31,Female,78857,17-05-2025,9,Sports,10240,Material quality is poor and got damaged within a few uses.
+1562,54,Female,72365,14-05-2025,5,Electronics,13017,Excellent performance with fast processing and smooth user experience.
+1563,22,Male,43820,25-04-2025,2,Beauty,15334,Caused breakouts and skin irritation within a few days of use.
+1564,28,Female,28344,18-04-2025,6,Appliances,10693,"energy efficient and user-friendly, totally worth the prize"
+1565,32,Female,88230,15-05-2025,3,Appliances,16588,"looks stylish but functionality is poor,service support is terrible"
+1566,45,Male,57411,11-04-2025,10,Beauty,16632,Very greasy and the fragrance is too strong to handle.
+1567,31,Male,68277,22-04-2025,8,Fashion,11977,Looks stylish but the fitting could have been better.
+1568,28,Female,43913,06-04-2025,5,Sports,17690,Sturdy build and gives excellent grip during intense workouts.
+1569,52,Female,30469,01-06-2025,5,Appliances,5269,"energy efficient and user-friendly, totally worth the prize"
+1570,39,Male,42897,05-05-2025,2,Electronics,10780,Looks good but the product stopped working unexpectedly within months
+1571,60,Female,74408,17-04-2025,5,Beauty,11437,"Perfect for dialy use, blends well and smells amazing"
+1572,28,Male,39151,03-05-2025,3,Fashion,15333,Received a totally different product from what was shown online.
+1573,59,Male,47071,05-05-2025,4,Electronics,826,Looks good but the product stopped working unexpectedly within months
+1574,21,Female,82636,20-05-2025,10,Fashion,770,The material feels cheap and started fading after one wash.
+1575,56,Male,27633,28-04-2025,7,Sports,17384,The product is okay but didn’t meet my high expectations.
+1576,40,Male,98925,13-04-2025,5,Appliances,3940,value for money with all the essential features
+1577,58,Female,92470,28-05-2025,2,Books,4504,The book was insightful and exceeded my expectations.
+1578,45,Male,84757,01-05-2025,8,Beauty,13722,Very greasy and the fragrance is too strong to handle.
+1579,32,Male,53753,24-05-2025,1,Beauty,17253,Caused breakouts and skin irritation within a few days of use.
+1580,29,Male,93331,25-04-2025,6,Appliances,15692,value for money with all the essential features
+1581,57,Female,49027,19-05-2025,7,Sports,5149,Material quality is poor and got damaged within a few uses.
+1582,60,Female,55620,10-05-2025,3,Sports,18366,The sports equipment is durable and performs well.
+1583,56,Male,55950,09-04-2025,5,Fashion,965,Received a totally different product from what was shown online.
+1584,29,Male,73756,17-05-2025,9,Appliances,18641,compact design with powerful performance
+1585,36,Female,88775,26-04-2025,6,Books,7865,The storyline is gripping and kept me hooked till the last page.
+1586,23,Male,57990,27-04-2025,6,Sports,4470,The product is okay but didn’t meet my high expectations.
+1587,41,Female,90383,20-04-2025,7,Electronics,19168,Excellent performance with fast processing and smooth user experience.
+1588,28,Male,63373,12-04-2025,6,Appliances,5907,value for money with all the essential features
+1589,36,Male,82073,25-05-2025,9,Electronics,14809,Crystal clear display and sound quality makes it totally worth buying.
+1590,21,Female,36443,31-05-2025,2,Beauty,5761,Gives an instant glow and feels super light on skin
+1591,43,Female,89446,10-04-2025,7,Appliances,7678,"build quality is excellent,works smoothly"
+1592,19,Female,44790,04-05-2025,10,Appliances,5072, performance is decent but the noice level is slightly high during operation
+1593,27,Male,81585,19-05-2025,5,Beauty,9723,"The product is overhyped, didn’t show any visible difference."
+1594,38,Male,92475,06-05-2025,5,Appliances,9974,value for money with all the essential features
+1595,46,Female,68227,17-04-2025,4,Electronics,5448,Excellent performance with fast processing and smooth user experience.
+1596,55,Female,66756,19-04-2025,9,Appliances,15059, performance is decent but the noice level is slightly high during operation
+1597,34,Female,25620,01-06-2025,5,Books,12761,The storyline is gripping and kept me hooked till the last page.
+1598,47,Male,77859,19-04-2025,1,Appliances,3197, performance is decent but the noice level is slightly high during operation
+1599,51,Female,33338,12-05-2025,6,Electronics,1405,Excellent performance with fast processing and smooth user experience.
+1600,23,Female,51972,23-04-2025,9,Electronics,13299,Started lagging and heating up just after a few weeks of use.
+1601,50,Male,49116,21-04-2025,1,Books,11472,Poorly written with a confusing plot and no clear direction.
+1602,53,Male,81931,24-05-2025,4,Sports,3218,Looks good but lacks proper cushioning and support for sports.
+1603,48,Female,23546,13-04-2025,8,Sports,13391,Material quality is poor and got damaged within a few uses.
+1604,32,Female,49222,18-04-2025,10,Appliances,10822, performance is decent but the noice level is slightly high during operation
+1605,43,Male,74460,05-04-2025,4,Books,4798,Overrated book with repetitive content and no fresh ideas.
+1606,47,Female,77503,27-04-2025,6,Sports,2184,Sturdy build and gives excellent grip during intense workouts.
+1607,36,Female,42447,04-05-2025,3,Beauty,3355,Gives an instant glow and feels super light on skin
+1608,43,Female,73925,23-04-2025,8,Beauty,7024,"Long-lasting effect with no side effects, totally satisfied."
+1609,59,Male,88971,30-04-2025,4,Fashion,16823,Received a totally different product from what was shown online.
+1610,18,Female,40777,15-05-2025,6,Fashion,5355,The fabric quality is excellent and feels very comfortable to wear.
+1611,44,Female,51207,20-05-2025,4,Beauty,3803,"Perfect for dialy use, blends well and smells amazing"
+1612,60,Female,77348,21-04-2025,4,Books,3847,The storyline is gripping and kept me hooked till the last page.
+1613,38,Female,47814,12-05-2025,8,Appliances,9858,"build quality is excellent,works smoothly"
+1614,43,Female,60955,25-05-2025,7,Beauty,1840,"Average results,works okay but nothing extraodinary"
+1615,40,Female,40609,31-05-2025,5,Books,3724,The storyline is gripping and kept me hooked till the last page.
+1616,36,Female,50995,05-04-2025,1,Electronics,18104,The electronic product works flawlessly and is worth the price.
+1617,42,Male,25262,12-05-2025,10,Electronics,4946,"Average build quality, works fine but feels a bit outdated."
+1618,36,Male,21909,21-04-2025,8,Beauty,2548,Very greasy and the fragrance is too strong to handle.
+1619,34,Male,63549,04-05-2025,3,Electronics,9995,Looks good but the product stopped working unexpectedly within months
+1620,55,Male,64660,11-05-2025,3,Fashion,12138,Received a totally different product from what was shown online.
+1621,23,Female,36226,10-05-2025,9,Sports,17972,Material quality is poor and got damaged within a few uses.
+1622,55,Male,27028,13-05-2025,5,Fashion,10216,Received a totally different product from what was shown online.
+1623,48,Female,72113,16-05-2025,1,Fashion,8803,The fashion item fits perfectly and the quality is excellent.
+1624,22,Female,79556,18-04-2025,4,Sports,15497,Sturdy build and gives excellent grip during intense workouts.
+1625,46,Female,34145,18-04-2025,6,Beauty,17598,"Average results,works okay but nothing extraodinary"
+1626,56,Male,99603,31-05-2025,7,Appliances,3420,value for money with all the essential features
+1627,28,Male,76436,11-04-2025,4,Beauty,985,"The product is overhyped, didn’t show any visible difference."
+1628,38,Female,57222,08-05-2025,7,Appliances,14023,"build quality is excellent,works smoothly"
+1629,35,Female,21257,24-04-2025,10,Fashion,13754,The material feels cheap and started fading after one wash.
+1630,45,Male,81177,21-04-2025,4,Appliances,13573,takes too long to complete the tasks and overheats
+1631,29,Male,47180,28-04-2025,4,Beauty,16289,"The product is overhyped, didn’t show any visible difference."
+1632,22,Male,51630,02-05-2025,2,Appliances,1347,takes too long to complete the tasks and overheats
+1633,49,Male,55551,28-05-2025,8,Sports,13559,The product is okay but didn’t meet my high expectations.
+1634,26,Female,24498,06-05-2025,4,Beauty,1249,"Perfect for dialy use, blends well and smells amazing"
+1635,39,Male,80837,11-04-2025,1,Beauty,13878,Caused breakouts and skin irritation within a few days of use.
+1636,18,Male,50394,27-04-2025,10,Appliances,5225,compact design with powerful performance
+1637,23,Female,98303,18-04-2025,4,Appliances,7343,"energy efficient and user-friendly, totally worth the prize"
+1638,60,Male,31448,25-04-2025,4,Sports,7178,The product is okay but didn’t meet my high expectations.
+1639,28,Male,48173,26-05-2025,10,Beauty,2546,Very greasy and the fragrance is too strong to handle.
+1640,20,Female,37754,09-05-2025,5,Sports,13349,Sturdy build and gives excellent grip during intense workouts.
+1641,36,Male,68464,29-04-2025,10,Sports,6646,"Lightweight, comfortable, and perfect for daily sports activities."
+1642,56,Female,83586,10-05-2025,3,Books,14406,The book was insightful and exceeded my expectations.
+1643,57,Male,87933,27-05-2025,1,Appliances,12057, performance is decent but the noice level is slightly high during operation
+1644,26,Female,23375,26-04-2025,7,Electronics,18836,Excellent performance with fast processing and smooth user experience.
+1645,22,Female,76592,08-05-2025,1,Electronics,1392,The electronic product works flawlessly and is worth the price.
+1646,58,Female,89312,05-05-2025,2,Appliances,17426,"looks stylish but functionality is poor,service support is terrible"
+1647,37,Male,87944,10-04-2025,2,Fashion,19786,Received a totally different product from what was shown online.
+1648,57,Male,96875,21-04-2025,10,Beauty,10947,Very greasy and the fragrance is too strong to handle.
+1649,19,Male,26987,24-04-2025,6,Electronics,18375,Crystal clear display and sound quality makes it totally worth buying.
+1650,27,Female,42019,05-05-2025,3,Electronics,15780,Excellent performance with fast processing and smooth user experience.
+1651,58,Male,67061,18-05-2025,2,Books,18543,Poorly written with a confusing plot and no clear direction.
+1652,34,Male,55342,22-05-2025,5,Fashion,11004,Received a totally different product from what was shown online.
+1653,41,Female,52455,16-04-2025,8,Beauty,5621,"Long-lasting effect with no side effects, totally satisfied."
+1654,20,Female,99242,05-04-2025,2,Fashion,1696,The fashion item fits perfectly and the quality is excellent.
+1655,19,Female,74456,14-04-2025,7,Sports,18108,Material quality is poor and got damaged within a few uses.
+1656,28,Male,43954,10-04-2025,10,Books,9066,Beautifully written with deep life lessons and relatable characters.
+1657,46,Female,92779,23-05-2025,4,Fashion,1229,The fabric quality is excellent and feels very comfortable to wear.
+1658,56,Female,92899,24-05-2025,2,Sports,11947,The sports equipment is durable and performs well.
+1659,29,Male,42917,17-04-2025,6,Appliances,11406,value for money with all the essential features
+1660,19,Male,96870,13-05-2025,10,Beauty,18138,Very greasy and the fragrance is too strong to handle.
+1661,38,Male,38946,25-04-2025,3,Books,18481,Overrated book with repetitive content and no fresh ideas.
+1662,52,Female,62825,04-04-2025,8,Electronics,9782,Started lagging and heating up just after a few weeks of use.
+1663,48,Male,82011,09-05-2025,8,Fashion,5477,Looks stylish but the fitting could have been better.
+1664,47,Male,21344,28-05-2025,10,Appliances,19943,compact design with powerful performance
+1665,31,Female,94900,06-05-2025,6,Sports,18341,Material quality is poor and got damaged within a few uses.
+1666,54,Male,50962,01-06-2025,8,Electronics,16223,Crystal clear display and sound quality makes it totally worth buying.
+1667,53,Male,77787,28-05-2025,6,Beauty,8979,Very greasy and the fragrance is too strong to handle.
+1668,36,Female,66172,10-05-2025,6,Fashion,15132,The fabric quality is excellent and feels very comfortable to wear.
+1669,60,Male,96384,11-04-2025,5,Electronics,7987,Looks good but the product stopped working unexpectedly within months
+1670,54,Female,44091,26-04-2025,6,Fashion,14169,The fabric quality is excellent and feels very comfortable to wear.
+1671,31,Female,93968,28-04-2025,10,Appliances,15452, performance is decent but the noice level is slightly high during operation
+1672,51,Female,67299,02-05-2025,4,Sports,13558,Sturdy build and gives excellent grip during intense workouts.
+1673,58,Male,33234,29-04-2025,3,Books,12385,Overrated book with repetitive content and no fresh ideas.
+1674,34,Female,74081,03-05-2025,4,Beauty,12553,"Perfect for dialy use, blends well and smells amazing"
+1675,22,Male,50871,10-04-2025,3,Appliances,1554,takes too long to complete the tasks and overheats
+1676,22,Male,20727,25-04-2025,10,Sports,7082,"Lightweight, comfortable, and perfect for daily sports activities."
+1677,20,Male,49824,28-05-2025,7,Electronics,18991,Crystal clear display and sound quality makes it totally worth buying.
+1678,48,Female,55417,19-04-2025,1,Appliances,14391,"stopped working properly within two months, very disappointed with durability"
+1679,53,Male,39376,12-05-2025,1,Beauty,11926,Caused breakouts and skin irritation within a few days of use.
+1680,56,Female,64665,09-04-2025,2,Appliances,1745,"looks stylish but functionality is poor,service support is terrible"
+1681,22,Female,49557,09-04-2025,9,Fashion,4673,The material feels cheap and started fading after one wash.
+1682,56,Male,82183,02-05-2025,2,Beauty,10697,Caused breakouts and skin irritation within a few days of use.
+1683,32,Female,82043,09-05-2025,10,Sports,9408,Looks good but lacks proper cushioning and support for sports.
+1684,39,Female,47486,22-04-2025,2,Books,10406,The book was insightful and exceeded my expectations.
+1685,38,Male,90639,10-04-2025,3,Sports,4658,Looks good but lacks proper cushioning and support for sports.
+1686,54,Female,73485,09-05-2025,9,Beauty,18929,"Long-lasting effect with no side effects, totally satisfied."
+1687,46,Male,76761,08-05-2025,6,Appliances,4069,value for money with all the essential features
+1688,43,Female,93535,09-05-2025,5,Books,16863,The storyline is gripping and kept me hooked till the last page.
+1689,28,Male,26622,06-05-2025,6,Books,8398,Beautifully written with deep life lessons and relatable characters.
+1690,42,Female,22808,17-04-2025,7,Appliances,1172,"build quality is excellent,works smoothly"
+1691,49,Male,92884,13-05-2025,8,Appliances,18838,compact design with powerful performance
+1692,25,Female,50912,28-04-2025,4,Fashion,3892,The fabric quality is excellent and feels very comfortable to wear.
+1693,33,Male,30129,19-04-2025,6,Beauty,7212,Very greasy and the fragrance is too strong to handle.
+1694,28,Male,61181,23-04-2025,1,Fashion,10418,Received a totally different product from what was shown online.
+1695,48,Female,49146,15-04-2025,6,Fashion,8375,The fabric quality is excellent and feels very comfortable to wear.
+1696,42,Female,44808,09-05-2025,8,Beauty,3959,"Long-lasting effect with no side effects, totally satisfied."
+1697,44,Male,47975,11-05-2025,6,Electronics,13123,Crystal clear display and sound quality makes it totally worth buying.
+1698,38,Female,69731,29-05-2025,10,Appliances,17373, performance is decent but the noice level is slightly high during operation
+1699,55,Female,44002,24-05-2025,3,Books,13977,The book was insightful and exceeded my expectations.
+1700,39,Male,36895,21-04-2025,8,Sports,10979,The product is okay but didn’t meet my high expectations.
+1701,58,Male,67662,11-05-2025,8,Beauty,15609,Very greasy and the fragrance is too strong to handle.
+1702,51,Male,58746,25-05-2025,4,Appliances,15825,value for money with all the essential features
+1703,36,Female,77865,23-05-2025,10,Sports,9531,Looks good but lacks proper cushioning and support for sports.
+1704,55,Female,65368,07-05-2025,9,Electronics,7962,Started lagging and heating up just after a few weeks of use.
+1705,40,Female,88941,03-04-2025,4,Books,17338,The storyline is gripping and kept me hooked till the last page.
+1706,19,Male,42106,01-06-2025,6,Beauty,8899,Very greasy and the fragrance is too strong to handle.
+1707,58,Male,56774,20-04-2025,2,Beauty,12879,Caused breakouts and skin irritation within a few days of use.
+1708,43,Male,29727,12-05-2025,1,Appliances,12158, performance is decent but the noice level is slightly high during operation
+1709,51,Female,51191,05-05-2025,5,Books,9978,The storyline is gripping and kept me hooked till the last page.
+1710,47,Male,36430,24-05-2025,1,Electronics,2923,Looks good but the product stopped working unexpectedly within months
+1711,51,Female,68337,17-04-2025,5,Beauty,12905,"Perfect for dialy use, blends well and smells amazing"
+1712,21,Female,52328,25-05-2025,4,Books,867,The storyline is gripping and kept me hooked till the last page.
+1713,29,Male,55206,24-05-2025,9,Electronics,14538,Crystal clear display and sound quality makes it totally worth buying.
+1714,19,Male,24904,22-05-2025,8,Books,3445,Beautifully written with deep life lessons and relatable characters.
+1715,53,Female,40332,13-05-2025,10,Appliances,10848, performance is decent but the noice level is slightly high during operation
+1716,26,Female,53886,24-05-2025,9,Appliances,1537, performance is decent but the noice level is slightly high during operation
+1717,34,Female,48404,18-04-2025,1,Sports,17207,The sports equipment is durable and performs well.
+1718,24,Female,20485,30-04-2025,8,Sports,12289,Material quality is poor and got damaged within a few uses.
+1719,23,Female,41608,08-04-2025,3,Electronics,1373,Excellent performance with fast processing and smooth user experience.
+1720,36,Male,38097,22-05-2025,6,Beauty,14439,Very greasy and the fragrance is too strong to handle.
+1721,25,Female,44990,03-04-2025,3,Beauty,13885,Gives an instant glow and feels super light on skin
+1722,30,Female,45871,11-04-2025,10,Fashion,16058,The material feels cheap and started fading after one wash.
+1723,29,Female,27096,06-05-2025,2,Appliances,8389,"looks stylish but functionality is poor,service support is terrible"
+1724,53,Male,36116,07-05-2025,8,Fashion,1121,Looks stylish but the fitting could have been better.
+1725,58,Male,47812,03-05-2025,8,Books,5927,Beautifully written with deep life lessons and relatable characters.
+1726,30,Male,22248,16-04-2025,5,Fashion,18360,Received a totally different product from what was shown online.
+1727,58,Female,47478,11-05-2025,5,Appliances,11459,"energy efficient and user-friendly, totally worth the prize"
+1728,37,Male,35045,27-05-2025,1,Books,18996,Poorly written with a confusing plot and no clear direction.
+1729,46,Male,77751,07-04-2025,8,Books,19740,Beautifully written with deep life lessons and relatable characters.
+1730,18,Male,78340,17-05-2025,2,Beauty,19721,Caused breakouts and skin irritation within a few days of use.
+1731,45,Female,76034,27-05-2025,3,Fashion,9436,The fashion item fits perfectly and the quality is excellent.
+1732,20,Male,60484,22-05-2025,4,Beauty,4376,"The product is overhyped, didn’t show any visible difference."
+1733,27,Female,63157,30-04-2025,5,Electronics,6428,Excellent performance with fast processing and smooth user experience.
+1734,46,Male,71808,30-05-2025,7,Electronics,2517,Crystal clear display and sound quality makes it totally worth buying.
+1735,31,Male,26253,17-04-2025,7,Appliances,2219,value for money with all the essential features
+1736,46,Male,62165,26-05-2025,3,Sports,12985,Looks good but lacks proper cushioning and support for sports.
+1737,26,Female,42127,31-05-2025,1,Sports,18904,The sports equipment is durable and performs well.
+1738,25,Male,66721,24-04-2025,9,Beauty,5243,Very greasy and the fragrance is too strong to handle.
+1739,42,Female,54331,19-05-2025,8,Appliances,18430,"build quality is excellent,works smoothly"
+1740,36,Male,70959,03-04-2025,7,Sports,1950,The product is okay but didn’t meet my high expectations.
+1741,39,Female,51742,24-04-2025,9,Beauty,9417,"Long-lasting effect with no side effects, totally satisfied."
+1742,35,Female,31969,28-04-2025,9,Beauty,15184,"Long-lasting effect with no side effects, totally satisfied."
+1743,40,Male,78963,25-04-2025,6,Electronics,14070,Crystal clear display and sound quality makes it totally worth buying.
+1744,39,Male,42612,11-04-2025,8,Fashion,11854,Looks stylish but the fitting could have been better.
+1745,47,Male,36648,09-04-2025,10,Electronics,4146,"Average build quality, works fine but feels a bit outdated."
+1746,30,Male,27142,23-05-2025,2,Electronics,13206,Looks good but the product stopped working unexpectedly within months
+1747,57,Male,45762,27-04-2025,3,Books,18450,Overrated book with repetitive content and no fresh ideas.
+1748,38,Female,52917,05-04-2025,5,Beauty,9596,"Perfect for dialy use, blends well and smells amazing"
+1749,43,Female,54857,25-05-2025,6,Appliances,19855,"build quality is excellent,works smoothly"
+1750,27,Male,28045,02-05-2025,10,Fashion,14574,Looks stylish but the fitting could have been better.
+1751,41,Male,60863,27-05-2025,4,Books,17553,Overrated book with repetitive content and no fresh ideas.
+1752,48,Female,57462,03-04-2025,5,Fashion,13065,The fabric quality is excellent and feels very comfortable to wear.
+1753,51,Male,60982,30-04-2025,7,Fashion,14592,Looks stylish but the fitting could have been better.
+1754,22,Male,25585,25-05-2025,10,Books,18798,Beautifully written with deep life lessons and relatable characters.
+1755,26,Female,41552,12-05-2025,3,Appliances,616,"looks stylish but functionality is poor,service support is terrible"
+1756,38,Male,91467,12-05-2025,9,Books,15581,Beautifully written with deep life lessons and relatable characters.
+1757,30,Male,41351,30-04-2025,4,Appliances,16732,value for money with all the essential features
+1758,47,Male,53828,17-05-2025,8,Sports,3109,The product is okay but didn’t meet my high expectations.
+1759,45,Male,48144,05-04-2025,2,Sports,4498,Looks good but lacks proper cushioning and support for sports.
+1760,38,Male,68328,15-04-2025,6,Fashion,19713,Looks stylish but the fitting could have been better.
+1761,29,Female,46975,17-05-2025,4,Beauty,17276,"Perfect for dialy use, blends well and smells amazing"
+1762,37,Female,92852,09-04-2025,6,Beauty,3002,"Average results,works okay but nothing extraodinary"
+1763,50,Male,45758,19-05-2025,4,Sports,2471,The product is okay but didn’t meet my high expectations.
+1764,24,Male,25553,26-04-2025,5,Appliances,18409,value for money with all the essential features
+1765,27,Female,35772,05-05-2025,3,Beauty,1428,"Perfect for dialy use, blends well and smells amazing"
+1766,56,Female,84252,13-05-2025,3,Beauty,11765,"Perfect for dialy use, blends well and smells amazing"
+1767,58,Female,62104,24-05-2025,8,Beauty,850,"Long-lasting effect with no side effects, totally satisfied."
+1768,42,Male,61638,14-05-2025,8,Beauty,16162,Very greasy and the fragrance is too strong to handle.
+1769,21,Male,86722,22-04-2025,10,Sports,3701,"Lightweight, comfortable, and perfect for daily sports activities."
+1770,33,Male,57612,14-04-2025,1,Beauty,8678,Caused breakouts and skin irritation within a few days of use.
+1771,51,Male,23647,09-04-2025,5,Fashion,19656,Received a totally different product from what was shown online.
+1772,39,Male,66158,02-05-2025,3,Beauty,1380,"The product is overhyped, didn’t show any visible difference."
+1773,34,Male,43034,21-05-2025,6,Sports,8348,The product is okay but didn’t meet my high expectations.
+1774,19,Male,29638,05-05-2025,4,Books,13153,Overrated book with repetitive content and no fresh ideas.
+1775,33,Male,55154,31-05-2025,2,Books,16046,Overrated book with repetitive content and no fresh ideas.
+1776,46,Male,85202,06-05-2025,7,Books,14623,Beautifully written with deep life lessons and relatable characters.
+1777,43,Female,29253,06-04-2025,9,Sports,15578,Material quality is poor and got damaged within a few uses.
+1778,48,Male,67519,14-05-2025,6,Books,4102,Beautifully written with deep life lessons and relatable characters.
+1779,57,Male,73837,13-05-2025,9,Fashion,13754,Looks stylish but the fitting could have been better.
+1780,26,Male,93180,29-05-2025,1,Appliances,17335, performance is decent but the noice level is slightly high during operation
+1781,22,Male,83674,11-04-2025,9,Appliances,10477,compact design with powerful performance
+1782,30,Female,88417,18-05-2025,7,Electronics,7542,Excellent performance with fast processing and smooth user experience.
+1783,41,Male,47467,26-05-2025,8,Fashion,17848,Looks stylish but the fitting could have been better.
+1784,19,Male,88721,10-04-2025,10,Electronics,16502,"Average build quality, works fine but feels a bit outdated."
+1785,21,Female,33106,31-05-2025,9,Books,15960,Poorly written with a confusing plot and no clear direction.
+1786,58,Female,57192,16-05-2025,8,Books,17129,Poorly written with a confusing plot and no clear direction.
+1787,23,Male,72570,04-05-2025,3,Electronics,15584,Looks good but the product stopped working unexpectedly within months
+1788,46,Male,47265,05-04-2025,5,Electronics,11811,Looks good but the product stopped working unexpectedly within months
+1789,50,Male,82423,20-04-2025,7,Sports,9009,The product is okay but didn’t meet my high expectations.
+1790,42,Male,84736,10-04-2025,9,Sports,10011,"Lightweight, comfortable, and perfect for daily sports activities."
+1791,26,Male,82517,09-05-2025,4,Electronics,11668,Looks good but the product stopped working unexpectedly within months
+1792,26,Male,34454,21-05-2025,1,Fashion,16949,Received a totally different product from what was shown online.
+1793,24,Female,46268,22-05-2025,1,Beauty,14186,Gives an instant glow and feels super light on skin
+1794,50,Female,42154,21-05-2025,10,Beauty,11917,Caused breakouts and skin irritation within a few days of use.
+1795,41,Female,96907,29-05-2025,6,Books,19469,The storyline is gripping and kept me hooked till the last page.
+1796,46,Male,82380,13-04-2025,8,Sports,4998,The product is okay but didn’t meet my high expectations.
+1797,56,Female,24325,01-05-2025,3,Books,608,The book was insightful and exceeded my expectations.
+1798,50,Male,27250,19-04-2025,5,Beauty,16876,"The product is overhyped, didn’t show any visible difference."
+1799,24,Male,33783,22-05-2025,4,Appliances,9961,value for money with all the essential features
+1800,49,Female,92286,13-04-2025,5,Electronics,16979,Excellent performance with fast processing and smooth user experience.
+1801,31,Female,44066,15-05-2025,1,Electronics,14431,The electronic product works flawlessly and is worth the price.
+1802,25,Female,53128,01-05-2025,9,Electronics,15998,Started lagging and heating up just after a few weeks of use.
+1803,52,Female,26893,12-04-2025,8,Electronics,9359,Started lagging and heating up just after a few weeks of use.
+1804,36,Female,52307,01-05-2025,10,Fashion,12095,The material feels cheap and started fading after one wash.
+1805,20,Male,91896,13-04-2025,6,Fashion,15143,Looks stylish but the fitting could have been better.
+1806,34,Female,76960,23-05-2025,4,Sports,3894,Sturdy build and gives excellent grip during intense workouts.
+1807,37,Female,36848,25-04-2025,4,Sports,3357,Sturdy build and gives excellent grip during intense workouts.
+1808,35,Female,96834,19-04-2025,3,Appliances,8952,"energy efficient and user-friendly, totally worth the prize"
+1809,34,Male,26969,04-05-2025,9,Electronics,14183,Crystal clear display and sound quality makes it totally worth buying.
+1810,23,Female,77914,08-05-2025,7,Electronics,9760,Excellent performance with fast processing and smooth user experience.
+1811,24,Male,73177,20-05-2025,1,Appliances,972, performance is decent but the noice level is slightly high during operation
+1812,19,Female,53298,07-05-2025,7,Beauty,3551,"Average results,works okay but nothing extraodinary"
+1813,49,Male,22184,18-05-2025,10,Books,1264,Beautifully written with deep life lessons and relatable characters.
+1814,22,Male,31078,22-04-2025,9,Fashion,17771,Looks stylish but the fitting could have been better.
+1815,35,Male,74122,08-05-2025,5,Electronics,14683,Looks good but the product stopped working unexpectedly within months
+1816,23,Male,68389,26-05-2025,8,Fashion,7856,Looks stylish but the fitting could have been better.
+1817,52,Female,61664,29-05-2025,3,Beauty,17664,"Perfect for dialy use, blends well and smells amazing"
+1818,56,Female,79804,08-04-2025,2,Fashion,3841,The fashion item fits perfectly and the quality is excellent.
+1819,43,Female,38878,21-04-2025,3,Appliances,9483,"energy efficient and user-friendly, totally worth the prize"
+1820,54,Male,98279,20-05-2025,1,Beauty,15874,Caused breakouts and skin irritation within a few days of use.
+1821,22,Male,81922,04-05-2025,3,Sports,574,Looks good but lacks proper cushioning and support for sports.
+1822,27,Male,75983,18-04-2025,1,Sports,4662,Looks good but lacks proper cushioning and support for sports.
+1823,43,Male,66506,25-05-2025,9,Books,6134,Beautifully written with deep life lessons and relatable characters.
+1824,44,Female,85459,16-04-2025,1,Appliances,18714,"stopped working properly within two months, very disappointed with durability"
+1825,45,Female,23025,09-04-2025,9,Beauty,18756,"Long-lasting effect with no side effects, totally satisfied."
+1826,28,Male,90597,25-04-2025,7,Appliances,9654,value for money with all the essential features
+1827,31,Male,92232,01-06-2025,5,Beauty,2520,"The product is overhyped, didn’t show any visible difference."
+1828,45,Female,80016,29-05-2025,10,Sports,5616,Looks good but lacks proper cushioning and support for sports.
+1829,31,Male,90687,23-05-2025,8,Electronics,1591,Crystal clear display and sound quality makes it totally worth buying.
+1830,42,Female,92432,20-04-2025,2,Fashion,2247,The fashion item fits perfectly and the quality is excellent.
+1831,54,Female,78946,01-05-2025,10,Fashion,5163,The material feels cheap and started fading after one wash.
+1832,49,Male,50936,28-05-2025,3,Sports,3440,Looks good but lacks proper cushioning and support for sports.
+1833,51,Female,69098,22-04-2025,8,Beauty,6512,"Long-lasting effect with no side effects, totally satisfied."
+1834,39,Female,73198,27-05-2025,7,Fashion,997,The material feels cheap and started fading after one wash.
+1835,24,Female,75215,29-04-2025,8,Sports,1846,Material quality is poor and got damaged within a few uses.
+1836,57,Male,67193,19-04-2025,8,Books,9162,Beautifully written with deep life lessons and relatable characters.
+1837,24,Female,88656,18-04-2025,8,Electronics,2609,Started lagging and heating up just after a few weeks of use.
+1838,53,Male,64574,12-05-2025,9,Electronics,1302,Crystal clear display and sound quality makes it totally worth buying.
+1839,35,Male,52977,11-05-2025,8,Appliances,8864,compact design with powerful performance
+1840,20,Female,76077,18-04-2025,6,Books,14080,The storyline is gripping and kept me hooked till the last page.
+1841,59,Male,88984,22-04-2025,7,Fashion,3618,Looks stylish but the fitting could have been better.
+1842,29,Male,41630,03-05-2025,10,Electronics,14633,"Average build quality, works fine but feels a bit outdated."
+1843,30,Male,23882,06-04-2025,2,Fashion,4187,Received a totally different product from what was shown online.
+1844,32,Female,69600,13-04-2025,5,Sports,19498,Sturdy build and gives excellent grip during intense workouts.
+1845,37,Male,66329,03-05-2025,1,Electronics,17334,Looks good but the product stopped working unexpectedly within months
+1846,55,Male,49154,06-05-2025,1,Books,4351,Poorly written with a confusing plot and no clear direction.
+1847,52,Male,28179,03-05-2025,4,Fashion,19524,Received a totally different product from what was shown online.
+1848,39,Female,51183,21-04-2025,3,Fashion,19855,The fabric quality is excellent and feels very comfortable to wear.
+1849,20,Male,48823,29-04-2025,2,Appliances,8010,takes too long to complete the tasks and overheats
+1850,20,Female,67563,24-04-2025,8,Sports,11208,Material quality is poor and got damaged within a few uses.
+1851,46,Male,36187,08-05-2025,1,Books,1287,Poorly written with a confusing plot and no clear direction.
+1852,42,Male,37520,27-05-2025,3,Beauty,11818,"The product is overhyped, didn’t show any visible difference."
+1853,48,Male,61614,23-05-2025,6,Sports,16393,The product is okay but didn’t meet my high expectations.
+1854,56,Female,81025,15-05-2025,6,Electronics,5982,Excellent performance with fast processing and smooth user experience.
+1855,34,Male,80686,23-04-2025,6,Electronics,18478,Crystal clear display and sound quality makes it totally worth buying.
+1856,54,Male,45667,26-04-2025,8,Fashion,10353,Looks stylish but the fitting could have been better.
+1857,35,Male,90651,28-05-2025,2,Appliances,15866,takes too long to complete the tasks and overheats
+1858,49,Female,62090,13-04-2025,4,Beauty,14251,"Perfect for dialy use, blends well and smells amazing"
+1859,42,Female,67649,01-06-2025,1,Sports,19846,The sports equipment is durable and performs well.
+1860,23,Male,55250,13-04-2025,6,Books,15990,Beautifully written with deep life lessons and relatable characters.
+1861,54,Female,42974,13-04-2025,6,Sports,4217,Material quality is poor and got damaged within a few uses.
+1862,21,Female,74358,30-04-2025,1,Electronics,3168,The electronic product works flawlessly and is worth the price.
+1863,54,Female,39389,16-05-2025,1,Appliances,14009,"stopped working properly within two months, very disappointed with durability"
+1864,36,Male,55356,26-04-2025,3,Beauty,15384,"The product is overhyped, didn’t show any visible difference."
+1865,26,Female,29409,22-04-2025,9,Fashion,7480,The material feels cheap and started fading after one wash.
+1866,26,Female,52716,17-05-2025,8,Beauty,12468,"Long-lasting effect with no side effects, totally satisfied."
+1867,56,Female,95606,14-05-2025,4,Fashion,19747,The fabric quality is excellent and feels very comfortable to wear.
+1868,18,Male,44513,07-04-2025,5,Fashion,5195,Looks stylish but the fitting could have been better.
+1869,46,Male,41821,30-05-2025,5,Beauty,14457,"The product is overhyped, didn’t show any visible difference."
+1870,36,Male,97762,11-04-2025,10,Beauty,17200,Very greasy and the fragrance is too strong to handle.
+1871,32,Female,44576,23-05-2025,1,Sports,19256,The sports equipment is durable and performs well.
+1872,37,Female,50806,10-05-2025,8,Fashion,14287,The material feels cheap and started fading after one wash.
+1873,38,Female,92531,08-04-2025,3,Appliances,19140,"energy efficient and user-friendly, totally worth the prize"
+1874,39,Female,79023,13-05-2025,1,Sports,13994,The sports equipment is durable and performs well.
+1875,35,Female,38364,01-05-2025,9,Appliances,732, performance is decent but the noice level is slightly high during operation
+1876,55,Female,30782,20-05-2025,3,Books,6748,The storyline is gripping and kept me hooked till the last page.
+1877,59,Male,59152,03-04-2025,8,Appliances,8427,compact design with powerful performance
+1878,33,Female,91428,27-05-2025,4,Appliances,867,"energy efficient and user-friendly, totally worth the prize"
+1879,19,Male,39632,05-04-2025,8,Beauty,15264,Very greasy and the fragrance is too strong to handle.
+1880,31,Female,25074,24-05-2025,10,Fashion,16587,The material feels cheap and started fading after one wash.
+1881,46,Male,27799,28-04-2025,6,Electronics,4938,Crystal clear display and sound quality makes it totally worth buying.
+1882,20,Female,31782,30-05-2025,1,Appliances,3611,"stopped working properly within two months, very disappointed with durability"
+1883,36,Male,55789,11-04-2025,8,Books,19126,Beautifully written with deep life lessons and relatable characters.
+1884,18,Female,91262,19-04-2025,4,Beauty,2806,"Perfect for dialy use, blends well and smells amazing"
+1885,39,Male,20444,23-05-2025,1,Appliances,10214,takes too long to complete the tasks and overheats
+1886,26,Female,27078,08-04-2025,9,Beauty,3468,"Long-lasting effect with no side effects, totally satisfied."
+1887,39,Male,96031,06-05-2025,7,Appliances,3944,value for money with all the essential features
+1888,59,Male,87560,18-05-2025,9,Fashion,7694,Looks stylish but the fitting could have been better.
+1889,33,Female,84453,20-04-2025,8,Sports,10961,Material quality is poor and got damaged within a few uses.
+1890,50,Female,21851,22-04-2025,3,Fashion,19858,The fabric quality is excellent and feels very comfortable to wear.
+1891,51,Female,99760,03-04-2025,9,Books,11148,Poorly written with a confusing plot and no clear direction.
+1892,49,Male,34717,13-04-2025,8,Books,6855,Beautifully written with deep life lessons and relatable characters.
+1893,49,Female,52262,10-05-2025,10,Beauty,10421,Caused breakouts and skin irritation within a few days of use.
+1894,39,Male,59329,08-05-2025,7,Beauty,5355,Very greasy and the fragrance is too strong to handle.
+1895,46,Male,93082,21-05-2025,10,Appliances,9899,compact design with powerful performance
+1896,38,Female,32777,30-05-2025,2,Beauty,15710,Gives an instant glow and feels super light on skin
+1897,40,Female,48504,08-04-2025,9,Beauty,15436,"Long-lasting effect with no side effects, totally satisfied."
+1898,39,Female,29053,17-05-2025,5,Books,3468,The storyline is gripping and kept me hooked till the last page.
+1899,53,Female,91402,31-05-2025,5,Books,9561,The storyline is gripping and kept me hooked till the last page.
+1900,48,Female,44416,10-05-2025,4,Beauty,13575,"Perfect for dialy use, blends well and smells amazing"
+1901,54,Male,31494,07-05-2025,3,Appliances,18868,takes too long to complete the tasks and overheats
+1902,36,Male,50762,01-05-2025,4,Beauty,7982,"The product is overhyped, didn’t show any visible difference."
+1903,47,Male,61925,04-04-2025,6,Fashion,2843,Looks stylish but the fitting could have been better.
+1904,38,Male,91262,07-04-2025,8,Beauty,13223,Very greasy and the fragrance is too strong to handle.
+1905,50,Female,96420,14-04-2025,5,Sports,4673,Sturdy build and gives excellent grip during intense workouts.
+1906,52,Female,40006,14-05-2025,7,Appliances,17481,"build quality is excellent,works smoothly"
+1907,29,Female,21468,21-05-2025,7,Books,17574,The storyline is gripping and kept me hooked till the last page.
+1908,60,Female,70791,06-05-2025,5,Sports,2848,Sturdy build and gives excellent grip during intense workouts.
+1909,28,Female,57916,04-05-2025,5,Appliances,5909,"energy efficient and user-friendly, totally worth the prize"
+1910,60,Male,59894,17-05-2025,5,Books,4846,Overrated book with repetitive content and no fresh ideas.
+1911,30,Female,57975,27-05-2025,9,Appliances,17380, performance is decent but the noice level is slightly high during operation
+1912,20,Female,32601,28-05-2025,8,Electronics,12757,Started lagging and heating up just after a few weeks of use.
+1913,26,Female,65306,25-04-2025,1,Fashion,9950,The fashion item fits perfectly and the quality is excellent.
+1914,58,Female,73137,03-04-2025,10,Electronics,14453,Started lagging and heating up just after a few weeks of use.
+1915,33,Female,38424,28-04-2025,10,Electronics,16678,Started lagging and heating up just after a few weeks of use.
+1916,32,Male,92693,26-05-2025,2,Beauty,13926,Caused breakouts and skin irritation within a few days of use.
+1917,45,Male,81505,03-05-2025,1,Fashion,19188,Received a totally different product from what was shown online.
+1918,59,Female,81600,15-05-2025,4,Books,17455,The storyline is gripping and kept me hooked till the last page.
+1919,44,Male,32169,25-04-2025,10,Electronics,12019,"Average build quality, works fine but feels a bit outdated."
+1920,53,Male,63598,18-04-2025,6,Appliances,1728,value for money with all the essential features
+1921,38,Female,97467,13-04-2025,8,Fashion,6139,The material feels cheap and started fading after one wash.
+1922,46,Male,21132,18-05-2025,5,Electronics,13706,Crystal clear display and sound quality makes it totally worth buying.
+1923,22,Male,68334,30-05-2025,3,Sports,10055,Looks good but lacks proper cushioning and support for sports.
+1924,29,Female,24035,26-04-2025,5,Books,17930,The storyline is gripping and kept me hooked till the last page.
+1925,21,Male,94552,23-04-2025,5,Books,18645,Overrated book with repetitive content and no fresh ideas.
+1926,26,Male,78306,15-04-2025,6,Appliances,10354,value for money with all the essential features
+1927,60,Male,73657,29-05-2025,2,Appliances,7207,takes too long to complete the tasks and overheats
+1928,49,Female,85027,19-04-2025,2,Beauty,4682,Gives an instant glow and feels super light on skin
+1929,28,Female,41957,20-05-2025,1,Sports,10960,The sports equipment is durable and performs well.
+1930,19,Male,53519,27-05-2025,10,Books,9280,Beautifully written with deep life lessons and relatable characters.
+1931,20,Female,89625,27-04-2025,3,Fashion,2408,The fabric quality is excellent and feels very comfortable to wear.
+1932,45,Male,46832,23-04-2025,2,Electronics,15795,Looks good but the product stopped working unexpectedly within months
+1933,37,Female,90595,11-04-2025,5,Beauty,2736,"Perfect for dialy use, blends well and smells amazing"
+1934,30,Female,35626,10-04-2025,3,Sports,19589,The sports equipment is durable and performs well.
+1935,54,Male,58881,08-05-2025,7,Sports,5703,The product is okay but didn’t meet my high expectations.
+1936,50,Female,48889,21-04-2025,9,Beauty,12100,"Long-lasting effect with no side effects, totally satisfied."
+1937,57,Female,51871,21-05-2025,10,Electronics,15880,Started lagging and heating up just after a few weeks of use.
+1938,46,Female,50660,20-04-2025,6,Beauty,8156,"Average results,works okay but nothing extraodinary"
+1939,22,Male,57073,20-05-2025,10,Books,6188,Beautifully written with deep life lessons and relatable characters.
+1940,43,Female,63175,04-04-2025,4,Sports,1630,Sturdy build and gives excellent grip during intense workouts.
+1941,42,Female,60635,19-04-2025,8,Appliances,6253,"build quality is excellent,works smoothly"
+1942,56,Male,26642,07-04-2025,10,Fashion,13214,Looks stylish but the fitting could have been better.
+1943,54,Male,62020,31-05-2025,5,Books,10715,Overrated book with repetitive content and no fresh ideas.
+1944,50,Male,23276,06-05-2025,1,Fashion,14749,Received a totally different product from what was shown online.
+1945,53,Male,57721,21-04-2025,3,Books,7451,Overrated book with repetitive content and no fresh ideas.
+1946,30,Female,75301,11-05-2025,7,Electronics,793,Started lagging and heating up just after a few weeks of use.
+1947,19,Male,92888,03-04-2025,6,Fashion,6965,Looks stylish but the fitting could have been better.
+1948,33,Male,34600,11-05-2025,6,Sports,5506,The product is okay but didn’t meet my high expectations.
+1949,45,Female,25771,09-04-2025,8,Beauty,18972,"Long-lasting effect with no side effects, totally satisfied."
+1950,21,Female,64653,12-04-2025,2,Electronics,5762,The electronic product works flawlessly and is worth the price.
+1951,43,Male,58018,17-04-2025,8,Books,2693,Beautifully written with deep life lessons and relatable characters.
+1952,52,Male,38910,05-05-2025,9,Beauty,17160,Very greasy and the fragrance is too strong to handle.
+1953,40,Male,38251,16-04-2025,2,Beauty,10646,Caused breakouts and skin irritation within a few days of use.
+1954,47,Female,43490,18-04-2025,1,Beauty,18931,Gives an instant glow and feels super light on skin
+1955,22,Female,95814,03-05-2025,6,Beauty,4010,"Average results,works okay but nothing extraodinary"
+1956,28,Male,32841,02-05-2025,1,Beauty,10995,Caused breakouts and skin irritation within a few days of use.
+1957,27,Female,43593,07-05-2025,5,Beauty,13710,"Perfect for dialy use, blends well and smells amazing"
+1958,55,Male,25602,27-04-2025,5,Fashion,1421,Looks stylish but the fitting could have been better.
+1959,58,Male,89031,26-05-2025,3,Appliances,3087,takes too long to complete the tasks and overheats
+1960,37,Male,24264,18-05-2025,8,Sports,9177,The product is okay but didn’t meet my high expectations.
+1961,46,Female,57731,20-04-2025,8,Books,7138,Poorly written with a confusing plot and no clear direction.
+1962,35,Male,59110,25-04-2025,1,Beauty,17527,Caused breakouts and skin irritation within a few days of use.
+1963,60,Female,29286,13-05-2025,7,Beauty,16137,"Average results,works okay but nothing extraodinary"
+1964,43,Female,34057,27-04-2025,1,Fashion,13662,The fashion item fits perfectly and the quality is excellent.
+1965,49,Female,94733,01-06-2025,2,Books,18940,The book was insightful and exceeded my expectations.
+1966,45,Female,93297,02-05-2025,1,Fashion,18073,The fashion item fits perfectly and the quality is excellent.
+1967,34,Female,35988,22-05-2025,1,Appliances,18108,"stopped working properly within two months, very disappointed with durability"
+1968,45,Female,48426,04-04-2025,10,Books,11233,Poorly written with a confusing plot and no clear direction.
+1969,53,Female,45951,03-04-2025,7,Electronics,7190,Started lagging and heating up just after a few weeks of use.
+1970,21,Male,71263,02-05-2025,6,Sports,2488,The product is okay but didn’t meet my high expectations.
+1971,45,Male,99374,17-05-2025,9,Appliances,14152,compact design with powerful performance
+1972,30,Male,52086,29-04-2025,10,Sports,17919,"Lightweight, comfortable, and perfect for daily sports activities."
+1973,40,Female,46182,02-05-2025,1,Electronics,14205,The electronic product works flawlessly and is worth the price.
+1974,52,Male,20130,19-05-2025,10,Beauty,16914,Very greasy and the fragrance is too strong to handle.
+1975,29,Female,75147,08-05-2025,7,Appliances,18461,"build quality is excellent,works smoothly"
+1976,29,Female,47914,06-04-2025,4,Books,18856,The storyline is gripping and kept me hooked till the last page.
+1977,58,Male,72526,01-05-2025,10,Books,12984,Beautifully written with deep life lessons and relatable characters.
+1978,59,Male,48176,09-05-2025,3,Sports,773,Looks good but lacks proper cushioning and support for sports.
+1979,60,Male,74376,16-05-2025,4,Electronics,18350,Looks good but the product stopped working unexpectedly within months
+1980,42,Male,87138,11-04-2025,2,Electronics,760,Looks good but the product stopped working unexpectedly within months
+1981,34,Female,48559,25-05-2025,1,Beauty,6414,Gives an instant glow and feels super light on skin
+1982,38,Male,31575,05-05-2025,5,Beauty,8039,"The product is overhyped, didn’t show any visible difference."
+1983,56,Male,61680,11-04-2025,6,Books,11569,Beautifully written with deep life lessons and relatable characters.
+1984,22,Female,68939,05-05-2025,4,Electronics,16924,Excellent performance with fast processing and smooth user experience.
+1985,22,Female,78287,30-05-2025,2,Beauty,5379,Gives an instant glow and feels super light on skin
+1986,53,Male,21041,06-04-2025,8,Beauty,10830,Very greasy and the fragrance is too strong to handle.
+1987,28,Female,89196,24-05-2025,5,Electronics,5425,Excellent performance with fast processing and smooth user experience.
+1988,52,Male,80301,15-05-2025,10,Books,5626,Beautifully written with deep life lessons and relatable characters.
+1989,49,Female,89495,09-05-2025,3,Sports,1664,Sturdy build and gives excellent grip during intense workouts.
+1990,18,Male,51860,02-05-2025,10,Electronics,12245,"Average build quality, works fine but feels a bit outdated."
+1991,31,Male,30279,14-05-2025,1,Sports,16446,Looks good but lacks proper cushioning and support for sports.
+1992,29,Male,87804,08-05-2025,1,Sports,10129,Looks good but lacks proper cushioning and support for sports.
+1993,41,Female,64096,19-04-2025,9,Fashion,9757,The material feels cheap and started fading after one wash.
+1994,23,Female,23887,22-05-2025,5,Electronics,15611,Excellent performance with fast processing and smooth user experience.
+1995,50,Male,25500,31-05-2025,1,Electronics,9798,Looks good but the product stopped working unexpectedly within months
+1996,47,Female,67156,08-05-2025,2,Beauty,6897,Gives an instant glow and feels super light on skin
+1997,18,Male,93127,15-05-2025,1,Appliances,17190,takes too long to complete the tasks and overheats
+1998,40,Male,36535,06-05-2025,10,Sports,18935,"Lightweight, comfortable, and perfect for daily sports activities."
+1999,47,Male,50547,14-04-2025,3,Appliances,2768,takes too long to complete the tasks and overheats
+2000,47,Male,69472,03-04-2025,5,Books,1696,Overrated book with repetitive content and no fresh ideas.
